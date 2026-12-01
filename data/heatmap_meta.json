@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-11-28T03:41:39.510565+00:00",
+  "updated_at": "2026-12-01T10:20:34.970074+00:00",
   "indexes": {
     "sp500": {
       "total_stocks": 497,
       "top5": [
         "AAPL",
-        "MSFT",
         "NVDA",
         "GOOGL",
+        "MSFT",
         "GOOG"
       ]
     },
@@ -15,18 +15,18 @@
       "total_stocks": 99,
       "top5": [
         "AAPL",
-        "MSFT",
         "NVDA",
         "GOOGL",
+        "MSFT",
         "GOOG"
       ]
     },
     "dia": {
-      "total_stocks": 30,
+      "total_stocks": 29,
       "top5": [
         "AAPL",
-        "MSFT",
         "NVDA",
+        "MSFT",
         "AMZN",
         "WMT"
       ]
