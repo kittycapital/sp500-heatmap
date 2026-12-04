@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-03T21:18:13.526151+00:00",
-  "total_stocks": 497,
+  "updated_at": "2026-12-04T10:54:26.383918+00:00",
+  "total_stocks": 496,
   "stocks": [
     {
       "symbol": "AAPL",
@@ -11,7 +11,7 @@
       "price_change_1d": -1.17,
       "price_change_5d": -2.46,
       "price_change_1mo": 2.6,
-      "total_volume": 32887463
+      "total_volume": 33510000
     },
     {
       "symbol": "NVDA",
@@ -22,7 +22,7 @@
       "price_change_1d": -0.76,
       "price_change_5d": 1.01,
       "price_change_1mo": -25.36,
-      "total_volume": 260536421
+      "total_volume": 264097100
     },
     {
       "symbol": "GOOGL",
@@ -33,7 +33,7 @@
       "price_change_1d": 0.03,
       "price_change_5d": 6.81,
       "price_change_1mo": 4.56,
-      "total_volume": 27411213
+      "total_volume": 27683700
     },
     {
       "symbol": "GOOG",
@@ -44,7 +44,7 @@
       "price_change_1d": -0.26,
       "price_change_5d": 6.18,
       "price_change_1mo": 3.49,
-      "total_volume": 14437887
+      "total_volume": 14569900
     },
     {
       "symbol": "MSFT",
@@ -55,7 +55,7 @@
       "price_change_1d": -1.98,
       "price_change_5d": -4.66,
       "price_change_1mo": -7.71,
-      "total_volume": 19986013
+      "total_volume": 20373000
     },
     {
       "symbol": "AMZN",
@@ -66,7 +66,7 @@
       "price_change_1d": -1.41,
       "price_change_5d": 5.87,
       "price_change_1mo": 5.35,
-      "total_volume": 34303655
+      "total_volume": 34695800
     },
     {
       "symbol": "TSLA",
@@ -77,7 +77,7 @@
       "price_change_1d": 0.04,
       "price_change_5d": 11.74,
       "price_change_1mo": 5.19,
-      "total_volume": 23434829
+      "total_volume": 24901600
     },
     {
       "symbol": "AVGO",
@@ -88,7 +88,7 @@
       "price_change_1d": 1.09,
       "price_change_5d": 14.37,
       "price_change_1mo": 6.78,
-      "total_volume": 15484647
+      "total_volume": 16518900
     },
     {
       "symbol": "META",
@@ -99,18 +99,18 @@
       "price_change_1d": -2.91,
       "price_change_5d": 2.89,
       "price_change_1mo": 3.42,
-      "total_volume": 9968489
+      "total_volume": 10486500
     },
     {
       "symbol": "LLY",
       "name": "Lilly (Eli)",
       "sector": "Health Care",
-      "current_price": 1390.82,
-      "market_cap": 1238865956172.6694,
-      "price_change_1d": -1.4,
-      "price_change_5d": -0.1,
-      "price_change_1mo": -1.31,
-      "total_volume": 2535577
+      "current_price": 1390.95,
+      "market_cap": 1238981757376.0403,
+      "price_change_1d": -1.39,
+      "price_change_5d": -0.09,
+      "price_change_1mo": -1.3,
+      "total_volume": 2649500
     },
     {
       "symbol": "BRK-B",
@@ -121,7 +121,7 @@
       "price_change_1d": -0.26,
       "price_change_5d": -0.84,
       "price_change_1mo": 3.3,
-      "total_volume": 3443595
+      "total_volume": 3562900
     },
     {
       "symbol": "MU",
@@ -132,7 +132,7 @@
       "price_change_1d": 5.78,
       "price_change_5d": 26.59,
       "price_change_1mo": -8.7,
-      "total_volume": 33971641
+      "total_volume": 34572600
     },
     {
       "symbol": "JPM",
@@ -143,7 +143,7 @@
       "price_change_1d": -1.29,
       "price_change_5d": 1.32,
       "price_change_1mo": -5.78,
-      "total_volume": 5722812
+      "total_volume": 6145900
     },
     {
       "symbol": "AMD",
@@ -154,18 +154,7 @@
       "price_change_1d": 7.14,
       "price_change_5d": 20.79,
       "price_change_1mo": 5.05,
-      "total_volume": 27890671
-    },
-    {
-      "symbol": "V",
-      "name": "Visa Inc.",
-      "sector": "Financials",
-      "current_price": 430.33,
-      "market_cap": 802909711323.6925,
-      "price_change_1d": -0.64,
-      "price_change_5d": 1.4,
-      "price_change_1mo": 1.32,
-      "total_volume": 5539837
+      "total_volume": 28118500
     },
     {
       "symbol": "JNJ",
@@ -176,7 +165,7 @@
       "price_change_1d": -1.18,
       "price_change_5d": -3.49,
       "price_change_1mo": -1.8,
-      "total_volume": 5730197
+      "total_volume": 5773200
     },
     {
       "symbol": "MA",
@@ -187,7 +176,7 @@
       "price_change_1d": -0.8,
       "price_change_5d": 1.04,
       "price_change_1mo": 1.33,
-      "total_volume": 2404979
+      "total_volume": 2412600
     },
     {
       "symbol": "ABBV",
@@ -198,7 +187,7 @@
       "price_change_1d": -0.21,
       "price_change_5d": -3.02,
       "price_change_1mo": -1.12,
-      "total_volume": 3647318
+      "total_volume": 3889500
     },
     {
       "symbol": "COST",
@@ -209,7 +198,7 @@
       "price_change_1d": 0.46,
       "price_change_5d": 0.78,
       "price_change_1mo": 8.21,
-      "total_volume": 1962423
+      "total_volume": 2010600
     },
     {
       "symbol": "PLTR",
@@ -220,7 +209,7 @@
       "price_change_1d": -1.13,
       "price_change_5d": 11.11,
       "price_change_1mo": 1.92,
-      "total_volume": 15221167
+      "total_volume": 15373000
     },
     {
       "symbol": "CSCO",
@@ -231,18 +220,18 @@
       "price_change_1d": 7.51,
       "price_change_5d": 15.77,
       "price_change_1mo": 7.33,
-      "total_volume": 32244474
+      "total_volume": 34209200
     },
     {
       "symbol": "CVX",
       "name": "Chevron Corporation",
       "sector": "Energy",
-      "current_price": 212.35,
-      "market_cap": 414348732131.60736,
-      "price_change_1d": -1.54,
-      "price_change_5d": 0.66,
+      "current_price": 212.33,
+      "market_cap": 414309698721.2322,
+      "price_change_1d": -1.55,
+      "price_change_5d": 0.65,
       "price_change_1mo": -6.0,
-      "total_volume": 4978959
+      "total_volume": 5158100
     },
     {
       "symbol": "KO",
@@ -253,18 +242,18 @@
       "price_change_1d": 0.29,
       "price_change_5d": -2.27,
       "price_change_1mo": -0.47,
-      "total_volume": 14284289
+      "total_volume": 14525700
     },
     {
       "symbol": "PG",
       "name": "Procter & Gamble",
       "sector": "Consumer Staples",
-      "current_price": 175.13,
-      "market_cap": 405913373150.8905,
-      "price_change_1d": 0.46,
-      "price_change_5d": 1.1,
-      "price_change_1mo": 7.07,
-      "total_volume": 9315781
+      "current_price": 175.15,
+      "market_cap": 405959703349.82434,
+      "price_change_1d": 0.48,
+      "price_change_5d": 1.11,
+      "price_change_1mo": 7.09,
+      "total_volume": 10835100
     },
     {
       "symbol": "PANW",
@@ -275,7 +264,7 @@
       "price_change_1d": 14.17,
       "price_change_5d": 29.7,
       "price_change_1mo": 31.33,
-      "total_volume": 19425857
+      "total_volume": 20013300
     },
     {
       "symbol": "HD",
@@ -283,21 +272,21 @@
       "sector": "Consumer Discretionary",
       "current_price": 354.87,
       "market_cap": 354107822020.5646,
-      "price_change_1d": -0.41,
-      "price_change_5d": -1.77,
-      "price_change_1mo": 4.02,
-      "total_volume": 2812482
+      "price_change_1d": 0.25,
+      "price_change_5d": -1.12,
+      "price_change_1mo": 4.71,
+      "total_volume": 3184300
     },
     {
       "symbol": "MRK",
       "name": "Merck & Co.",
       "sector": "Health Care",
-      "current_price": 142.76,
-      "market_cap": 351938460876.881,
-      "price_change_1d": 0.03,
-      "price_change_5d": 1.76,
-      "price_change_1mo": -3.77,
-      "total_volume": 6967926
+      "current_price": 142.75,
+      "market_cap": 351913821962.0,
+      "price_change_1d": 0.02,
+      "price_change_5d": 1.75,
+      "price_change_1mo": -3.78,
+      "total_volume": 7395800
     },
     {
       "symbol": "GE",
@@ -308,18 +297,18 @@
       "price_change_1d": 0.41,
       "price_change_5d": 7.12,
       "price_change_1mo": 7.52,
-      "total_volume": 4586912
+      "total_volume": 5106000
     },
     {
       "symbol": "ORCL",
       "name": "Oracle Corporation",
       "sector": "Information Technology",
-      "current_price": 107.67,
-      "market_cap": 335683619604.1261,
-      "price_change_1d": 0.45,
-      "price_change_5d": 3.65,
-      "price_change_1mo": -9.69,
-      "total_volume": 26104338
+      "current_price": 107.69,
+      "market_cap": 335745987085.3319,
+      "price_change_1d": 0.47,
+      "price_change_5d": 3.67,
+      "price_change_1mo": -9.67,
+      "total_volume": 26789900
     },
     {
       "symbol": "INTC",
@@ -330,7 +319,7 @@
       "price_change_1d": 4.23,
       "price_change_5d": 15.77,
       "price_change_1mo": 5.15,
-      "total_volume": 99854748
+      "total_volume": 100819300
     },
     {
       "symbol": "BAC",
@@ -341,18 +330,7 @@
       "price_change_1d": -2.08,
       "price_change_5d": -2.16,
       "price_change_1mo": -4.2,
-      "total_volume": 39318229
-    },
-    {
-      "symbol": "UNH",
-      "name": "UnitedHealth Group",
-      "sector": "Health Care",
-      "current_price": 362.97,
-      "market_cap": 325229328208.44763,
-      "price_change_1d": 1.04,
-      "price_change_5d": 4.85,
-      "price_change_1mo": -9.36,
-      "total_volume": 6076490
+      "total_volume": 39736000
     },
     {
       "symbol": "PM",
@@ -363,7 +341,7 @@
       "price_change_1d": 1.35,
       "price_change_5d": 2.02,
       "price_change_1mo": -9.72,
-      "total_volume": 4714239
+      "total_volume": 4882400
     },
     {
       "symbol": "CRWD",
@@ -374,7 +352,7 @@
       "price_change_1d": 13.53,
       "price_change_5d": 29.78,
       "price_change_1mo": 12.33,
-      "total_volume": 22107290
+      "total_volume": 23004000
     },
     {
       "symbol": "RTX",
@@ -385,7 +363,7 @@
       "price_change_1d": 0.85,
       "price_change_5d": 4.74,
       "price_change_1mo": 1.72,
-      "total_volume": 3937146
+      "total_volume": 3939600
     },
     {
       "symbol": "AMAT",
@@ -396,7 +374,7 @@
       "price_change_1d": 3.88,
       "price_change_5d": 10.57,
       "price_change_1mo": -7.99,
-      "total_volume": 5635156
+      "total_volume": 5990200
     },
     {
       "symbol": "CAT",
@@ -407,18 +385,18 @@
       "price_change_1d": 1.7,
       "price_change_5d": 9.64,
       "price_change_1mo": -2.85,
-      "total_volume": 2951198
+      "total_volume": 3441400
     },
     {
       "symbol": "MS",
       "name": "Morgan Stanley",
       "sector": "Financials",
-      "current_price": 173.69,
-      "market_cap": 271485092727.87506,
-      "price_change_1d": -0.63,
-      "price_change_5d": 3.66,
-      "price_change_1mo": -6.48,
-      "total_volume": 4314178
+      "current_price": 173.73,
+      "market_cap": 271547603988.40613,
+      "price_change_1d": -0.61,
+      "price_change_5d": 3.69,
+      "price_change_1mo": -6.46,
+      "total_volume": 4408900
     },
     {
       "symbol": "TXN",
@@ -429,7 +407,7 @@
       "price_change_1d": 3.43,
       "price_change_5d": 9.05,
       "price_change_1mo": -2.45,
-      "total_volume": 5397470
+      "total_volume": 5569100
     },
     {
       "symbol": "LRCX",
@@ -440,7 +418,7 @@
       "price_change_1d": 5.94,
       "price_change_5d": 14.2,
       "price_change_1mo": -7.16,
-      "total_volume": 11021711
+      "total_volume": 11731500
     },
     {
       "symbol": "IBM",
@@ -451,7 +429,7 @@
       "price_change_1d": 8.71,
       "price_change_5d": 12.81,
       "price_change_1mo": 9.53,
-      "total_volume": 13397028
+      "total_volume": 13605300
     },
     {
       "symbol": "AMGN",
@@ -462,7 +440,7 @@
       "price_change_1d": -1.01,
       "price_change_5d": 1.76,
       "price_change_1mo": 3.19,
-      "total_volume": 1638532
+      "total_volume": 1651000
     },
     {
       "symbol": "TMO",
@@ -473,7 +451,7 @@
       "price_change_1d": -1.14,
       "price_change_5d": 1.31,
       "price_change_1mo": 1.74,
-      "total_volume": 1728348
+      "total_volume": 2118500
     },
     {
       "symbol": "ANET",
@@ -484,7 +462,7 @@
       "price_change_1d": 1.14,
       "price_change_5d": 22.66,
       "price_change_1mo": 22.55,
-      "total_volume": 9288672
+      "total_volume": 10217000
     },
     {
       "symbol": "NFLX",
@@ -495,7 +473,7 @@
       "price_change_1d": -0.7,
       "price_change_5d": 0.62,
       "price_change_1mo": -4.11,
-      "total_volume": 32766943
+      "total_volume": 32909800
     },
     {
       "symbol": "GS",
@@ -506,7 +484,7 @@
       "price_change_1d": -0.52,
       "price_change_5d": 5.81,
       "price_change_1mo": -5.69,
-      "total_volume": 1659516
+      "total_volume": 1785500
     },
     {
       "symbol": "LIN",
@@ -514,21 +492,21 @@
       "sector": "Materials",
       "current_price": 528.14,
       "market_cap": 242460513765.92004,
-      "price_change_1d": 0.95,
-      "price_change_5d": 0.67,
-      "price_change_1mo": 1.62,
-      "total_volume": 1675606
+      "price_change_1d": 1.26,
+      "price_change_5d": 0.98,
+      "price_change_1mo": 1.93,
+      "total_volume": 1915100
     },
     {
       "symbol": "DELL",
       "name": "Dell Technologies",
       "sector": "Information Technology",
-      "current_price": 376.09,
-      "market_cap": 239122814819.08417,
-      "price_change_1d": 5.3,
-      "price_change_5d": 26.6,
-      "price_change_1mo": -4.25,
-      "total_volume": 7262401
+      "current_price": 376.18,
+      "market_cap": 239180035638.16833,
+      "price_change_1d": 5.33,
+      "price_change_5d": 26.63,
+      "price_change_1mo": -4.23,
+      "total_volume": 7324300
     },
     {
       "symbol": "GEV",
@@ -539,18 +517,18 @@
       "price_change_1d": 2.7,
       "price_change_5d": 17.68,
       "price_change_1mo": -2.42,
-      "total_volume": 2799402
+      "total_volume": 2807900
     },
     {
       "symbol": "DIS",
       "name": "Walt Disney Company",
       "sector": "Communication Services",
-      "current_price": 129.91,
-      "market_cap": 221890140424.87146,
-      "price_change_1d": -1.1,
-      "price_change_5d": 3.43,
-      "price_change_1mo": 14.85,
-      "total_volume": 11782242
+      "current_price": 129.95,
+      "market_cap": 221958450144.10712,
+      "price_change_1d": -1.07,
+      "price_change_5d": 3.46,
+      "price_change_1mo": 14.89,
+      "total_volume": 12281600
     },
     {
       "symbol": "GILD",
@@ -561,7 +539,7 @@
       "price_change_1d": -1.38,
       "price_change_5d": -2.8,
       "price_change_1mo": 0.86,
-      "total_volume": 5086232
+      "total_volume": 5237400
     },
     {
       "symbol": "AXP",
@@ -572,7 +550,7 @@
       "price_change_1d": -2.3,
       "price_change_5d": 0.21,
       "price_change_1mo": -4.55,
-      "total_volume": 2170137
+      "total_volume": 2350300
     },
     {
       "symbol": "APH",
@@ -583,7 +561,7 @@
       "price_change_1d": 0.27,
       "price_change_5d": 12.32,
       "price_change_1mo": 2.81,
-      "total_volume": 11588458
+      "total_volume": 11596800
     },
     {
       "symbol": "KLAC",
@@ -594,7 +572,7 @@
       "price_change_1d": 4.99,
       "price_change_5d": 14.97,
       "price_change_1mo": 0.92,
-      "total_volume": 8466092
+      "total_volume": 8612200
     },
     {
       "symbol": "MCD",
@@ -605,18 +583,18 @@
       "price_change_1d": 0.86,
       "price_change_5d": -0.19,
       "price_change_1mo": 6.52,
-      "total_volume": 4040873
+      "total_volume": 4972200
     },
     {
       "symbol": "C",
       "name": "Citigroup",
       "sector": "Financials",
-      "current_price": 117.61,
-      "market_cap": 194668604489.84668,
-      "price_change_1d": -1.31,
-      "price_change_5d": 3.78,
-      "price_change_1mo": -4.46,
-      "total_volume": 7340488
+      "current_price": 117.62,
+      "market_cap": 194685160070.935,
+      "price_change_1d": -1.3,
+      "price_change_5d": 3.79,
+      "price_change_1mo": -4.45,
+      "total_volume": 8283400
     },
     {
       "symbol": "PEP",
@@ -627,7 +605,7 @@
       "price_change_1d": -1.32,
       "price_change_5d": -3.07,
       "price_change_1mo": -0.65,
-      "total_volume": 7159949
+      "total_volume": 7231300
     },
     {
       "symbol": "NEE",
@@ -638,7 +616,7 @@
       "price_change_1d": -0.03,
       "price_change_5d": 3.13,
       "price_change_1mo": 3.59,
-      "total_volume": 9019854
+      "total_volume": 9146300
     },
     {
       "symbol": "QCOM",
@@ -646,10 +624,10 @@
       "sector": "Information Technology",
       "current_price": 169.03,
       "market_cap": 180862098693.84766,
-      "price_change_1d": 1.46,
-      "price_change_5d": 0.22,
-      "price_change_1mo": 4.29,
-      "total_volume": 8580414
+      "price_change_1d": 2.02,
+      "price_change_5d": 0.78,
+      "price_change_1mo": 4.87,
+      "total_volume": 8621700
     },
     {
       "symbol": "DE",
@@ -660,18 +638,7 @@
       "price_change_1d": 3.14,
       "price_change_5d": 3.86,
       "price_change_1mo": -0.27,
-      "total_volume": 1043305
-    },
-    {
-      "symbol": "UNP",
-      "name": "Union Pacific Corporation",
-      "sector": "Industrials",
-      "current_price": 301.96,
-      "market_cap": 179439850537.53662,
-      "price_change_1d": -0.52,
-      "price_change_5d": 1.2,
-      "price_change_1mo": -1.64,
-      "total_volume": 2686625
+      "total_volume": 1043400
     },
     {
       "symbol": "BLK",
@@ -682,7 +649,7 @@
       "price_change_1d": -0.79,
       "price_change_5d": 1.45,
       "price_change_1mo": -0.75,
-      "total_volume": 706510
+      "total_volume": 725600
     },
     {
       "symbol": "TMUS",
@@ -693,7 +660,7 @@
       "price_change_1d": -2.82,
       "price_change_5d": 1.49,
       "price_change_1mo": 6.09,
-      "total_volume": 3166634
+      "total_volume": 3224300
     },
     {
       "symbol": "ABT",
@@ -704,7 +671,7 @@
       "price_change_1d": -3.74,
       "price_change_5d": -5.45,
       "price_change_1mo": -7.31,
-      "total_volume": 9440167
+      "total_volume": 9723200
     },
     {
       "symbol": "ADI",
@@ -715,7 +682,7 @@
       "price_change_1d": 4.01,
       "price_change_5d": 9.84,
       "price_change_1mo": -11.37,
-      "total_volume": 3971233
+      "total_volume": 3978000
     },
     {
       "symbol": "COP",
@@ -726,7 +693,7 @@
       "price_change_1d": -2.25,
       "price_change_5d": 1.84,
       "price_change_1mo": -5.74,
-      "total_volume": 5411401
+      "total_volume": 5483600
     },
     {
       "symbol": "PFE",
@@ -737,18 +704,18 @@
       "price_change_1d": -1.01,
       "price_change_5d": -0.49,
       "price_change_1mo": -6.31,
-      "total_volume": 19985452
+      "total_volume": 20754600
     },
     {
       "symbol": "DHR",
       "name": "Danaher Corporation",
       "sector": "Health Care",
-      "current_price": 228.33,
-      "market_cap": 160637192277.15338,
-      "price_change_1d": -0.15,
-      "price_change_5d": 0.43,
-      "price_change_1mo": 0.16,
-      "total_volume": 1670174
+      "current_price": 228.38,
+      "market_cap": 160672370964.90906,
+      "price_change_1d": -0.13,
+      "price_change_5d": 0.45,
+      "price_change_1mo": 0.18,
+      "total_volume": 1671200
     },
     {
       "symbol": "SCHW",
@@ -759,7 +726,7 @@
       "price_change_1d": -1.98,
       "price_change_5d": -3.12,
       "price_change_1mo": 2.41,
-      "total_volume": 9710902
+      "total_volume": 10022400
     },
     {
       "symbol": "T",
@@ -770,7 +737,7 @@
       "price_change_1d": -0.69,
       "price_change_5d": -0.35,
       "price_change_1mo": 6.76,
-      "total_volume": 37147815
+      "total_volume": 39326100
     },
     {
       "symbol": "CRM",
@@ -781,7 +748,7 @@
       "price_change_1d": -4.93,
       "price_change_5d": -7.27,
       "price_change_1mo": -19.14,
-      "total_volume": 24867192
+      "total_volume": 25199600
     },
     {
       "symbol": "TJX",
@@ -792,7 +759,7 @@
       "price_change_1d": 0.67,
       "price_change_5d": -5.86,
       "price_change_1mo": -2.12,
-      "total_volume": 5172962
+      "total_volume": 5417000
     },
     {
       "symbol": "ACN",
@@ -803,7 +770,7 @@
       "price_change_1d": 6.06,
       "price_change_5d": 3.83,
       "price_change_1mo": -4.31,
-      "total_volume": 6191711
+      "total_volume": 6394300
     },
     {
       "symbol": "MRVL",
@@ -814,7 +781,7 @@
       "price_change_1d": 4.89,
       "price_change_5d": 23.31,
       "price_change_1mo": -5.81,
-      "total_volume": 35691316
+      "total_volume": 35934900
     },
     {
       "symbol": "ISRG",
@@ -825,7 +792,7 @@
       "price_change_1d": -0.35,
       "price_change_5d": -1.91,
       "price_change_1mo": -4.09,
-      "total_volume": 1556766
+      "total_volume": 1559600
     },
     {
       "symbol": "CB",
@@ -836,7 +803,7 @@
       "price_change_1d": -0.79,
       "price_change_5d": -1.75,
       "price_change_1mo": 1.33,
-      "total_volume": 1262184
+      "total_volume": 1263500
     },
     {
       "symbol": "LMT",
@@ -847,7 +814,7 @@
       "price_change_1d": 1.92,
       "price_change_5d": 3.79,
       "price_change_1mo": -3.3,
-      "total_volume": 1311207
+      "total_volume": 1425600
     },
     {
       "symbol": "ETN",
@@ -858,7 +825,7 @@
       "price_change_1d": 1.11,
       "price_change_5d": 12.02,
       "price_change_1mo": -2.45,
-      "total_volume": 1926474
+      "total_volume": 1988500
     },
     {
       "symbol": "BA",
@@ -869,7 +836,7 @@
       "price_change_1d": 0.39,
       "price_change_5d": 5.49,
       "price_change_1mo": -1.04,
-      "total_volume": 5687970
+      "total_volume": 5795600
     },
     {
       "symbol": "SPGI",
@@ -880,18 +847,18 @@
       "price_change_1d": -1.48,
       "price_change_5d": 0.07,
       "price_change_1mo": -2.76,
-      "total_volume": 1435605
+      "total_volume": 1460000
     },
     {
       "symbol": "LOW",
       "name": "Lowe's",
       "sector": "Consumer Discretionary",
-      "current_price": 238.05,
-      "market_cap": 133557458115.98236,
-      "price_change_1d": 0.67,
-      "price_change_5d": 1.02,
-      "price_change_1mo": 9.12,
-      "total_volume": 2238086
+      "current_price": 238.08,
+      "market_cap": 133574288868.58942,
+      "price_change_1d": 0.68,
+      "price_change_5d": 1.03,
+      "price_change_1mo": 9.14,
+      "total_volume": 2238500
     },
     {
       "symbol": "STX",
@@ -902,7 +869,7 @@
       "price_change_1d": 0.75,
       "price_change_5d": 23.15,
       "price_change_1mo": -2.03,
-      "total_volume": 4249093
+      "total_volume": 4260900
     },
     {
       "symbol": "UBER",
@@ -913,7 +880,7 @@
       "price_change_1d": -1.19,
       "price_change_5d": -1.52,
       "price_change_1mo": -2.05,
-      "total_volume": 18954257
+      "total_volume": 18983900
     },
     {
       "symbol": "APP",
@@ -924,7 +891,7 @@
       "price_change_1d": -5.1,
       "price_change_5d": 5.77,
       "price_change_1mo": 75.15,
-      "total_volume": 4133433
+      "total_volume": 4193900
     },
     {
       "symbol": "PGR",
@@ -935,7 +902,7 @@
       "price_change_1d": -0.44,
       "price_change_5d": -4.33,
       "price_change_1mo": -2.37,
-      "total_volume": 2621800
+      "total_volume": 2698000
     },
     {
       "symbol": "BMY",
@@ -946,7 +913,7 @@
       "price_change_1d": 0.08,
       "price_change_5d": 2.55,
       "price_change_1mo": 0.17,
-      "total_volume": 8365167
+      "total_volume": 8774800
     },
     {
       "symbol": "MO",
@@ -957,7 +924,7 @@
       "price_change_1d": -0.27,
       "price_change_5d": 1.11,
       "price_change_1mo": -0.05,
-      "total_volume": 4753589
+      "total_volume": 5224900
     },
     {
       "symbol": "SBUX",
@@ -968,7 +935,7 @@
       "price_change_1d": -0.55,
       "price_change_5d": 1.54,
       "price_change_1mo": 5.41,
-      "total_volume": 5395480
+      "total_volume": 5401000
     },
     {
       "symbol": "ADP",
@@ -979,7 +946,7 @@
       "price_change_1d": -0.61,
       "price_change_5d": -0.48,
       "price_change_1mo": 5.5,
-      "total_volume": 1418178
+      "total_volume": 1418400
     },
     {
       "symbol": "MCK",
@@ -990,7 +957,7 @@
       "price_change_1d": -0.04,
       "price_change_5d": -2.0,
       "price_change_1mo": 5.75,
-      "total_volume": 643808
+      "total_volume": 769200
     },
     {
       "symbol": "PLD",
@@ -1001,7 +968,7 @@
       "price_change_1d": -0.04,
       "price_change_5d": 0.72,
       "price_change_1mo": -1.32,
-      "total_volume": 2168800
+      "total_volume": 2413700
     },
     {
       "symbol": "PH",
@@ -1012,7 +979,7 @@
       "price_change_1d": 0.57,
       "price_change_5d": 6.99,
       "price_change_1mo": 3.7,
-      "total_volume": 605686
+      "total_volume": 606000
     },
     {
       "symbol": "FTNT",
@@ -1023,7 +990,7 @@
       "price_change_1d": 11.32,
       "price_change_5d": 21.95,
       "price_change_1mo": 30.4,
-      "total_volume": 10476032
+      "total_volume": 10555400
     },
     {
       "symbol": "SYK",
@@ -1034,7 +1001,7 @@
       "price_change_1d": -0.73,
       "price_change_5d": -5.78,
       "price_change_1mo": 2.23,
-      "total_volume": 2198300
+      "total_volume": 2201800
     },
     {
       "symbol": "MDT",
@@ -1045,7 +1012,7 @@
       "price_change_1d": -1.68,
       "price_change_5d": -3.22,
       "price_change_1mo": -6.37,
-      "total_volume": 8716211
+      "total_volume": 9030000
     },
     {
       "symbol": "NEM",
@@ -1056,18 +1023,18 @@
       "price_change_1d": 2.38,
       "price_change_5d": 9.27,
       "price_change_1mo": 1.87,
-      "total_volume": 6592212
+      "total_volume": 7345500
     },
     {
       "symbol": "SNDK",
       "name": "SanDisk",
       "sector": "Information Technology",
-      "current_price": 101.12,
-      "market_cap": 115106407836.8753,
-      "price_change_1d": 7.12,
-      "price_change_5d": -8.59,
-      "price_change_1mo": -41.3,
-      "total_volume": 142909454
+      "current_price": 94.39,
+      "market_cap": 115106404710.40001,
+      "price_change_1d": -2.71,
+      "price_change_5d": -19.45,
+      "price_change_1mo": -44.69,
+      "total_volume": 146936587
     },
     {
       "symbol": "CME",
@@ -1078,7 +1045,7 @@
       "price_change_1d": -2.02,
       "price_change_5d": 1.71,
       "price_change_1mo": 3.54,
-      "total_volume": 1581642
+      "total_volume": 1584300
     },
     {
       "symbol": "SO",
@@ -1089,7 +1056,7 @@
       "price_change_1d": 0.27,
       "price_change_5d": 1.21,
       "price_change_1mo": 2.46,
-      "total_volume": 5541193
+      "total_volume": 5642300
     },
     {
       "symbol": "BKNG",
@@ -1100,7 +1067,7 @@
       "price_change_1d": -2.3,
       "price_change_5d": -1.06,
       "price_change_1mo": -3.79,
-      "total_volume": 5305790
+      "total_volume": 5351200
     },
     {
       "symbol": "MAR",
@@ -1111,7 +1078,7 @@
       "price_change_1d": -0.73,
       "price_change_5d": 1.99,
       "price_change_1mo": 2.04,
-      "total_volume": 974047
+      "total_volume": 974100
     },
     {
       "symbol": "CVS",
@@ -1122,7 +1089,7 @@
       "price_change_1d": 1.32,
       "price_change_5d": 5.24,
       "price_change_1mo": -3.62,
-      "total_volume": 10023986
+      "total_volume": 12166400
     },
     {
       "symbol": "COF",
@@ -1133,7 +1100,7 @@
       "price_change_1d": -1.87,
       "price_change_5d": -1.68,
       "price_change_1mo": -14.5,
-      "total_volume": 3510677
+      "total_volume": 3514600
     },
     {
       "symbol": "ABNB",
@@ -1144,7 +1111,7 @@
       "price_change_1d": -1.16,
       "price_change_5d": 5.83,
       "price_change_1mo": 6.47,
-      "total_volume": 3032706
+      "total_volume": 3033200
     },
     {
       "symbol": "REGN",
@@ -1155,18 +1122,18 @@
       "price_change_1d": 0.28,
       "price_change_5d": 1.99,
       "price_change_1mo": 4.28,
-      "total_volume": 603207
+      "total_volume": 628700
     },
     {
       "symbol": "GLW",
       "name": "Corning Inc.",
       "sector": "Information Technology",
-      "current_price": 119.64,
-      "market_cap": 103062332435.70369,
-      "price_change_1d": 3.38,
-      "price_change_5d": 19.36,
-      "price_change_1mo": -2.66,
-      "total_volume": 6647975
+      "current_price": 119.63,
+      "market_cap": 103049411944.8712,
+      "price_change_1d": 3.37,
+      "price_change_5d": 19.34,
+      "price_change_1mo": -2.67,
+      "total_volume": 7041100
     },
     {
       "symbol": "PWR",
@@ -1177,7 +1144,7 @@
       "price_change_1d": 0.08,
       "price_change_5d": 20.3,
       "price_change_1mo": 9.51,
-      "total_volume": 1820092
+      "total_volume": 1828700
     },
     {
       "symbol": "DUK",
@@ -1188,7 +1155,7 @@
       "price_change_1d": 0.03,
       "price_change_5d": -0.42,
       "price_change_1mo": 3.18,
-      "total_volume": 4446534
+      "total_volume": 4543400
     },
     {
       "symbol": "MPC",
@@ -1199,7 +1166,7 @@
       "price_change_1d": -0.78,
       "price_change_5d": 8.52,
       "price_change_1mo": -12.45,
-      "total_volume": 1563896
+      "total_volume": 1575600
     },
     {
       "symbol": "MRSH",
@@ -1210,18 +1177,7 @@
       "price_change_1d": -0.44,
       "price_change_5d": -1.47,
       "price_change_1mo": 3.94,
-      "total_volume": 1684584
-    },
-    {
-      "symbol": "UPS",
-      "name": "United Parcel Service",
-      "sector": "Industrials",
-      "current_price": 119.13,
-      "market_cap": 101435543947.72952,
-      "price_change_1d": 1.16,
-      "price_change_5d": 6.87,
-      "price_change_1mo": 10.19,
-      "total_volume": 4951297
+      "total_volume": 1774900
     },
     {
       "symbol": "GD",
@@ -1232,7 +1188,7 @@
       "price_change_1d": 0.72,
       "price_change_5d": 3.86,
       "price_change_1mo": 0.19,
-      "total_volume": 927710
+      "total_volume": 947100
     },
     {
       "symbol": "EQIX",
@@ -1243,18 +1199,7 @@
       "price_change_1d": 0.66,
       "price_change_5d": 3.95,
       "price_change_1mo": 2.84,
-      "total_volume": 600743
-    },
-    {
-      "symbol": "VLO",
-      "name": "Valero Energy",
-      "sector": "Energy",
-      "current_price": 356.86,
-      "market_cap": 99522682898.7793,
-      "price_change_1d": 0.04,
-      "price_change_5d": 10.48,
-      "price_change_1mo": -6.11,
-      "total_volume": 2230528
+      "total_volume": 726500
     },
     {
       "symbol": "MRNA",
@@ -1265,7 +1210,7 @@
       "price_change_1d": -2.66,
       "price_change_5d": 11.37,
       "price_change_1mo": 11.38,
-      "total_volume": 8275960
+      "total_volume": 8310500
     },
     {
       "symbol": "ICE",
@@ -1276,29 +1221,29 @@
       "price_change_1d": -1.78,
       "price_change_5d": -0.65,
       "price_change_1mo": 2.54,
-      "total_volume": 3560173
+      "total_volume": 3560200
     },
     {
       "symbol": "MMM",
       "name": "3M",
       "sector": "Industrials",
-      "current_price": 191.02,
-      "market_cap": 98705685433.18692,
-      "price_change_1d": -0.47,
-      "price_change_5d": 0.63,
-      "price_change_1mo": 7.55,
-      "total_volume": 2186790
+      "current_price": 190.97,
+      "market_cap": 98679847377.5534,
+      "price_change_1d": -0.49,
+      "price_change_5d": 0.6,
+      "price_change_1mo": 7.52,
+      "total_volume": 2423600
     },
     {
       "symbol": "BX",
       "name": "Blackstone Inc.",
       "sector": "Financials",
-      "current_price": 124.02,
-      "market_cap": 98061524806.48203,
-      "price_change_1d": 1.25,
-      "price_change_5d": 4.26,
-      "price_change_1mo": 3.23,
-      "total_volume": 3429645
+      "current_price": 124.05,
+      "market_cap": 98085250610.94817,
+      "price_change_1d": 1.27,
+      "price_change_5d": 4.29,
+      "price_change_1mo": 3.25,
+      "total_volume": 3433300
     },
     {
       "symbol": "PSX",
@@ -1309,7 +1254,7 @@
       "price_change_1d": -0.62,
       "price_change_5d": 6.42,
       "price_change_1mo": -8.19,
-      "total_volume": 2115779
+      "total_volume": 2141300
     },
     {
       "symbol": "CSX",
@@ -1320,7 +1265,7 @@
       "price_change_1d": 0.19,
       "price_change_5d": 3.25,
       "price_change_1mo": 2.33,
-      "total_volume": 9197893
+      "total_volume": 9736100
     },
     {
       "symbol": "HCA",
@@ -1331,7 +1276,7 @@
       "price_change_1d": 1.1,
       "price_change_5d": -5.92,
       "price_change_1mo": -1.24,
-      "total_volume": 1002406
+      "total_volume": 1002500
     },
     {
       "symbol": "TT",
@@ -1342,7 +1287,7 @@
       "price_change_1d": 1.22,
       "price_change_5d": 7.45,
       "price_change_1mo": 4.88,
-      "total_volume": 1061487
+      "total_volume": 1234000
     },
     {
       "symbol": "MSI",
@@ -1353,7 +1298,7 @@
       "price_change_1d": 0.99,
       "price_change_5d": 4.56,
       "price_change_1mo": 16.08,
-      "total_volume": 812452
+      "total_volume": 812500
     },
     {
       "symbol": "EMR",
@@ -1364,7 +1309,7 @@
       "price_change_1d": 1.01,
       "price_change_5d": 7.8,
       "price_change_1mo": 2.5,
-      "total_volume": 2097645
+      "total_volume": 2098500
     },
     {
       "symbol": "CEG",
@@ -1375,18 +1320,18 @@
       "price_change_1d": 0.9,
       "price_change_5d": 11.99,
       "price_change_1mo": 2.59,
-      "total_volume": 2253870
+      "total_volume": 2279800
     },
     {
       "symbol": "HWM",
       "name": "Howmet Aerospace",
       "sector": "Industrials",
-      "current_price": 231.5,
-      "market_cap": 92058403435.0,
-      "price_change_1d": 1.57,
-      "price_change_5d": 9.68,
-      "price_change_1mo": 8.77,
-      "total_volume": 2038292
+      "current_price": 231.35,
+      "market_cap": 91998756788.62701,
+      "price_change_1d": 1.5,
+      "price_change_5d": 9.61,
+      "price_change_1mo": 8.7,
+      "total_volume": 2063100
     },
     {
       "symbol": "NOW",
@@ -1397,7 +1342,7 @@
       "price_change_1d": -2.54,
       "price_change_5d": -4.79,
       "price_change_1mo": -17.22,
-      "total_volume": 26958031
+      "total_volume": 28452700
     },
     {
       "symbol": "RCL",
@@ -1408,18 +1353,7 @@
       "price_change_1d": 0.74,
       "price_change_5d": 6.05,
       "price_change_1mo": 3.75,
-      "total_volume": 1165014
-    },
-    {
-      "symbol": "USB",
-      "name": "U.S. Bancorp",
-      "sector": "Financials",
-      "current_price": 56.94,
-      "market_cap": 88724408355.62582,
-      "price_change_1d": -2.65,
-      "price_change_5d": -2.75,
-      "price_change_1mo": -5.87,
-      "total_volume": 7179339
+      "total_volume": 1199100
     },
     {
       "symbol": "JCI",
@@ -1430,7 +1364,7 @@
       "price_change_1d": 2.72,
       "price_change_5d": 8.16,
       "price_change_1mo": 0.79,
-      "total_volume": 3607572
+      "total_volume": 3609900
     },
     {
       "symbol": "CMCSA",
@@ -1441,7 +1375,7 @@
       "price_change_1d": -1.5,
       "price_change_5d": -3.19,
       "price_change_1mo": 4.36,
-      "total_volume": 20539768
+      "total_volume": 20552400
     },
     {
       "symbol": "ECL",
@@ -1452,7 +1386,7 @@
       "price_change_1d": 0.6,
       "price_change_5d": 1.1,
       "price_change_1mo": 1.27,
-      "total_volume": 827531
+      "total_volume": 856800
     },
     {
       "symbol": "SHW",
@@ -1463,7 +1397,7 @@
       "price_change_1d": 0.58,
       "price_change_5d": -0.14,
       "price_change_1mo": 2.55,
-      "total_volume": 922094
+      "total_volume": 1021800
     },
     {
       "symbol": "CTAS",
@@ -1474,7 +1408,7 @@
       "price_change_1d": -2.35,
       "price_change_5d": -4.07,
       "price_change_1mo": -2.62,
-      "total_volume": 3687744
+      "total_volume": 3688100
     },
     {
       "symbol": "KKR",
@@ -1485,7 +1419,7 @@
       "price_change_1d": 0.62,
       "price_change_5d": 2.83,
       "price_change_1mo": -1.07,
-      "total_volume": 3347940
+      "total_volume": 4856000
     },
     {
       "symbol": "MNST",
@@ -1496,7 +1430,7 @@
       "price_change_1d": 0.21,
       "price_change_5d": 2.72,
       "price_change_1mo": -8.87,
-      "total_volume": 9839173
+      "total_volume": 9845000
     },
     {
       "symbol": "PNC",
@@ -1507,7 +1441,7 @@
       "price_change_1d": -2.36,
       "price_change_5d": -2.7,
       "price_change_1mo": -7.46,
-      "total_volume": 1897444
+      "total_volume": 2162300
     },
     {
       "symbol": "ADBE",
@@ -1518,7 +1452,7 @@
       "price_change_1d": -2.24,
       "price_change_5d": -6.45,
       "price_change_1mo": -13.39,
-      "total_volume": 4015194
+      "total_volume": 4023700
     },
     {
       "symbol": "AMT",
@@ -1529,7 +1463,7 @@
       "price_change_1d": -0.61,
       "price_change_5d": -1.52,
       "price_change_1mo": -3.46,
-      "total_volume": 1717248
+      "total_volume": 1717900
     },
     {
       "symbol": "MDLZ",
@@ -1540,7 +1474,7 @@
       "price_change_1d": -0.75,
       "price_change_5d": -1.99,
       "price_change_1mo": 0.12,
-      "total_volume": 8059082
+      "total_volume": 8165600
     },
     {
       "symbol": "CDNS",
@@ -1551,7 +1485,7 @@
       "price_change_1d": -0.29,
       "price_change_5d": 3.84,
       "price_change_1mo": -7.07,
-      "total_volume": 2075951
+      "total_volume": 2077700
     },
     {
       "symbol": "ELV",
@@ -1562,7 +1496,7 @@
       "price_change_1d": 0.87,
       "price_change_5d": -0.57,
       "price_change_1mo": -6.32,
-      "total_volume": 1254918
+      "total_volume": 1256500
     },
     {
       "symbol": "MCO",
@@ -1573,7 +1507,7 @@
       "price_change_1d": -0.75,
       "price_change_5d": -0.29,
       "price_change_1mo": -4.09,
-      "total_volume": 611495
+      "total_volume": 629200
     },
     {
       "symbol": "NOC",
@@ -1584,7 +1518,7 @@
       "price_change_1d": 3.54,
       "price_change_5d": 5.83,
       "price_change_1mo": 5.92,
-      "total_volume": 970014
+      "total_volume": 970300
     },
     {
       "symbol": "TRV",
@@ -1595,7 +1529,7 @@
       "price_change_1d": -1.44,
       "price_change_5d": -1.15,
       "price_change_1mo": 0.85,
-      "total_volume": 1567209
+      "total_volume": 1871000
     },
     {
       "symbol": "HLT",
@@ -1606,7 +1540,7 @@
       "price_change_1d": -1.25,
       "price_change_5d": 0.79,
       "price_change_1mo": 1.2,
-      "total_volume": 1630548
+      "total_volume": 1855100
     },
     {
       "symbol": "SNPS",
@@ -1617,7 +1551,7 @@
       "price_change_1d": -0.33,
       "price_change_5d": 5.15,
       "price_change_1mo": -8.61,
-      "total_volume": 1479663
+      "total_volume": 1481600
     },
     {
       "symbol": "ITW",
@@ -1628,18 +1562,18 @@
       "price_change_1d": 0.4,
       "price_change_5d": 0.2,
       "price_change_1mo": -1.52,
-      "total_volume": 1022888
+      "total_volume": 1045600
     },
     {
       "symbol": "TGT",
       "name": "Target",
       "sector": "Consumer Staples",
-      "current_price": 175.93,
+      "current_price": 175.95,
       "market_cap": 79659977975.39064,
-      "price_change_1d": -0.19,
-      "price_change_5d": 2.15,
-      "price_change_1mo": 11.86,
-      "total_volume": 2863231
+      "price_change_1d": -0.18,
+      "price_change_5d": 2.17,
+      "price_change_1mo": 11.88,
+      "total_volume": 2896700
     },
     {
       "symbol": "CL",
@@ -1650,7 +1584,7 @@
       "price_change_1d": -0.12,
       "price_change_5d": -1.2,
       "price_change_1mo": 1.06,
-      "total_volume": 3795925
+      "total_volume": 3820500
     },
     {
       "symbol": "EOG",
@@ -1661,7 +1595,7 @@
       "price_change_1d": -2.39,
       "price_change_5d": 0.97,
       "price_change_1mo": -5.16,
-      "total_volume": 2795513
+      "total_volume": 2937200
     },
     {
       "symbol": "FCX",
@@ -1672,7 +1606,7 @@
       "price_change_1d": 1.38,
       "price_change_5d": 10.85,
       "price_change_1mo": -14.53,
-      "total_volume": 10071030
+      "total_volume": 10268900
     },
     {
       "symbol": "FDX",
@@ -1683,7 +1617,7 @@
       "price_change_1d": 0.28,
       "price_change_5d": 5.19,
       "price_change_1mo": 2.09,
-      "total_volume": 1179411
+      "total_volume": 1204200
     },
     {
       "symbol": "DASH",
@@ -1694,7 +1628,7 @@
       "price_change_1d": -0.66,
       "price_change_5d": 4.89,
       "price_change_1mo": -8.18,
-      "total_volume": 2600606
+      "total_volume": 3147400
     },
     {
       "symbol": "NSC",
@@ -1705,7 +1639,7 @@
       "price_change_1d": -0.02,
       "price_change_5d": 3.58,
       "price_change_1mo": -1.76,
-      "total_volume": 886615
+      "total_volume": 886600
     },
     {
       "symbol": "HON",
@@ -1716,7 +1650,7 @@
       "price_change_1d": 0.44,
       "price_change_5d": 5.43,
       "price_change_1mo": 6.39,
-      "total_volume": 2836821
+      "total_volume": 3163600
     },
     {
       "symbol": "RSG",
@@ -1727,7 +1661,7 @@
       "price_change_1d": -0.64,
       "price_change_5d": -2.74,
       "price_change_1mo": 0.5,
-      "total_volume": 1700123
+      "total_volume": 1791600
     },
     {
       "symbol": "SPG",
@@ -1738,7 +1672,7 @@
       "price_change_1d": -0.06,
       "price_change_5d": -1.47,
       "price_change_1mo": 3.97,
-      "total_volume": 1083787
+      "total_volume": 1181700
     },
     {
       "symbol": "AJG",
@@ -1749,7 +1683,7 @@
       "price_change_1d": -0.16,
       "price_change_5d": -1.59,
       "price_change_1mo": 3.17,
-      "total_volume": 1059835
+      "total_volume": 1124100
     },
     {
       "symbol": "KMI",
@@ -1760,7 +1694,7 @@
       "price_change_1d": -1.16,
       "price_change_5d": 4.48,
       "price_change_1mo": 1.22,
-      "total_volume": 11887314
+      "total_volume": 13106200
     },
     {
       "symbol": "APO",
@@ -1771,7 +1705,7 @@
       "price_change_1d": 1.21,
       "price_change_5d": 3.15,
       "price_change_1mo": 4.53,
-      "total_volume": 3371207
+      "total_volume": 3374000
     },
     {
       "symbol": "ORLY",
@@ -1782,7 +1716,7 @@
       "price_change_1d": -2.4,
       "price_change_5d": -6.04,
       "price_change_1mo": 0.17,
-      "total_volume": 5685353
+      "total_volume": 5686300
     },
     {
       "symbol": "SLB",
@@ -1793,18 +1727,7 @@
       "price_change_1d": -1.52,
       "price_change_5d": 1.9,
       "price_change_1mo": -5.48,
-      "total_volume": 9279034
-    },
-    {
-      "symbol": "URI",
-      "name": "United Rentals",
-      "sector": "Industrials",
-      "current_price": 1169.0,
-      "market_cap": 72380491372.0,
-      "price_change_1d": 3.86,
-      "price_change_5d": 15.09,
-      "price_change_1mo": -0.37,
-      "total_volume": 524627
+      "total_volume": 9321200
     },
     {
       "symbol": "NXPI",
@@ -1815,7 +1738,7 @@
       "price_change_1d": 8.85,
       "price_change_5d": 18.05,
       "price_change_1mo": 11.5,
-      "total_volume": 5188953
+      "total_volume": 5227400
     },
     {
       "symbol": "APD",
@@ -1826,7 +1749,7 @@
       "price_change_1d": 0.82,
       "price_change_5d": 2.98,
       "price_change_1mo": 2.4,
-      "total_volume": 730302
+      "total_volume": 772800
     },
     {
       "symbol": "INTU",
@@ -1837,7 +1760,7 @@
       "price_change_1d": -1.45,
       "price_change_5d": 0.29,
       "price_change_1mo": -22.6,
-      "total_volume": 3513088
+      "total_volume": 3557900
     },
     {
       "symbol": "MPWR",
@@ -1848,7 +1771,7 @@
       "price_change_1d": 6.31,
       "price_change_5d": 22.05,
       "price_change_1mo": 17.21,
-      "total_volume": 734957
+      "total_volume": 745200
     },
     {
       "symbol": "AON",
@@ -1859,7 +1782,7 @@
       "price_change_1d": -1.52,
       "price_change_5d": -3.63,
       "price_change_1mo": 0.45,
-      "total_volume": 1114743
+      "total_volume": 1114800
     },
     {
       "symbol": "AEP",
@@ -1870,7 +1793,7 @@
       "price_change_1d": 0.01,
       "price_change_5d": 2.12,
       "price_change_1mo": 0.74,
-      "total_volume": 1937336
+      "total_volume": 1938800
     },
     {
       "symbol": "CI",
@@ -1878,10 +1801,10 @@
       "sector": "Health Care",
       "current_price": 269.22,
       "market_cap": 70940159794.0784,
-      "price_change_1d": -0.14,
-      "price_change_5d": -0.81,
-      "price_change_1mo": -8.8,
-      "total_volume": 1237712
+      "price_change_1d": 0.44,
+      "price_change_5d": -0.23,
+      "price_change_1mo": -8.27,
+      "total_volume": 1580800
     },
     {
       "symbol": "GM",
@@ -1892,7 +1815,7 @@
       "price_change_1d": -0.34,
       "price_change_5d": -2.87,
       "price_change_1mo": -9.3,
-      "total_volume": 4886532
+      "total_volume": 4914200
     },
     {
       "symbol": "DDOG",
@@ -1903,7 +1826,7 @@
       "price_change_1d": 1.35,
       "price_change_5d": 20.4,
       "price_change_1mo": -11.83,
-      "total_volume": 7470730
+      "total_volume": 7664500
     },
     {
       "symbol": "GWW",
@@ -1914,7 +1837,7 @@
       "price_change_1d": 0.27,
       "price_change_5d": 2.34,
       "price_change_1mo": 5.36,
-      "total_volume": 147813
+      "total_volume": 147800
     },
     {
       "symbol": "KMB",
@@ -1925,7 +1848,7 @@
       "price_change_1d": 0.27,
       "price_change_5d": 0.1,
       "price_change_1mo": 1.21,
-      "total_volume": 4382018
+      "total_volume": 4385200
     },
     {
       "symbol": "COR",
@@ -1936,7 +1859,7 @@
       "price_change_1d": 0.95,
       "price_change_5d": -0.52,
       "price_change_1mo": 4.45,
-      "total_volume": 934736
+      "total_volume": 934700
     },
     {
       "symbol": "TDG",
@@ -1947,7 +1870,7 @@
       "price_change_1d": 1.32,
       "price_change_5d": 5.94,
       "price_change_1mo": 0.45,
-      "total_volume": 171973
+      "total_volume": 174400
     },
     {
       "symbol": "ROST",
@@ -1958,7 +1881,7 @@
       "price_change_1d": -0.39,
       "price_change_5d": -7.37,
       "price_change_1mo": -10.31,
-      "total_volume": 3150042
+      "total_volume": 3236500
     },
     {
       "symbol": "HOOD",
@@ -1969,7 +1892,7 @@
       "price_change_1d": -2.94,
       "price_change_5d": 11.28,
       "price_change_1mo": -12.69,
-      "total_volume": 31326319
+      "total_volume": 31570100
     },
     {
       "symbol": "ALL",
@@ -1980,7 +1903,7 @@
       "price_change_1d": -1.15,
       "price_change_5d": -2.76,
       "price_change_1mo": -0.03,
-      "total_volume": 1396051
+      "total_volume": 1398700
     },
     {
       "symbol": "TRGP",
@@ -1991,7 +1914,7 @@
       "price_change_1d": -1.41,
       "price_change_5d": 6.15,
       "price_change_1mo": 2.84,
-      "total_volume": 1201460
+      "total_volume": 1230400
     },
     {
       "symbol": "DLR",
@@ -2002,7 +1925,7 @@
       "price_change_1d": -0.01,
       "price_change_5d": 2.9,
       "price_change_1mo": -2.67,
-      "total_volume": 1457170
+      "total_volume": 1459600
     },
     {
       "symbol": "CRH",
@@ -2013,7 +1936,7 @@
       "price_change_1d": 2.75,
       "price_change_5d": -0.88,
       "price_change_1mo": 0.26,
-      "total_volume": 4331960
+      "total_volume": 4403900
     },
     {
       "symbol": "BSX",
@@ -2024,18 +1947,18 @@
       "price_change_1d": 0.02,
       "price_change_5d": -2.26,
       "price_change_1mo": -0.5,
-      "total_volume": 14330787
+      "total_volume": 14544100
     },
     {
       "symbol": "HPE",
       "name": "Hewlett Packard Enterprise",
       "sector": "Information Technology",
-      "current_price": 48.02,
-      "market_cap": 63194320602.41699,
-      "price_change_1d": 4.1,
-      "price_change_5d": 17.64,
-      "price_change_1mo": -6.19,
-      "total_volume": 18611179
+      "current_price": 48.01,
+      "market_cap": 63181157791.137695,
+      "price_change_1d": 4.08,
+      "price_change_5d": 17.61,
+      "price_change_1mo": -6.21,
+      "total_volume": 19021800
     },
     {
       "symbol": "PSA",
@@ -2046,7 +1969,7 @@
       "price_change_1d": 0.3,
       "price_change_5d": -0.89,
       "price_change_1mo": 0.52,
-      "total_volume": 712246
+      "total_volume": 712200
     },
     {
       "symbol": "CMI",
@@ -2057,7 +1980,7 @@
       "price_change_1d": 1.62,
       "price_change_5d": 8.51,
       "price_change_1mo": -8.33,
-      "total_volume": 1138374
+      "total_volume": 1226800
     },
     {
       "symbol": "MET",
@@ -2068,7 +1991,7 @@
       "price_change_1d": -1.43,
       "price_change_5d": -0.3,
       "price_change_1mo": -0.86,
-      "total_volume": 3468805
+      "total_volume": 3699900
     },
     {
       "symbol": "TEL",
@@ -2079,7 +2002,7 @@
       "price_change_1d": 1.61,
       "price_change_5d": 2.33,
       "price_change_1mo": -0.14,
-      "total_volume": 1224260
+      "total_volume": 1225100
     },
     {
       "symbol": "CAH",
@@ -2090,7 +2013,7 @@
       "price_change_1d": -0.23,
       "price_change_5d": -5.19,
       "price_change_1mo": 5.47,
-      "total_volume": 1752272
+      "total_volume": 1887900
     },
     {
       "symbol": "NDAQ",
@@ -2101,7 +2024,7 @@
       "price_change_1d": -1.13,
       "price_change_5d": 4.21,
       "price_change_1mo": 2.73,
-      "total_volume": 3090125
+      "total_volume": 3090700
     },
     {
       "symbol": "FAST",
@@ -2112,7 +2035,7 @@
       "price_change_1d": 0.66,
       "price_change_5d": 1.28,
       "price_change_1mo": 2.02,
-      "total_volume": 4503419
+      "total_volume": 4504000
     },
     {
       "symbol": "D",
@@ -2123,7 +2046,7 @@
       "price_change_1d": -0.16,
       "price_change_5d": 2.71,
       "price_change_1mo": 3.12,
-      "total_volume": 4795296
+      "total_volume": 5003500
     },
     {
       "symbol": "AFL",
@@ -2134,7 +2057,7 @@
       "price_change_1d": -1.15,
       "price_change_5d": -3.14,
       "price_change_1mo": -0.39,
-      "total_volume": 2019710
+      "total_volume": 2085700
     },
     {
       "symbol": "EW",
@@ -2145,7 +2068,7 @@
       "price_change_1d": 0.05,
       "price_change_5d": -1.32,
       "price_change_1mo": 12.55,
-      "total_volume": 3387773
+      "total_volume": 3436400
     },
     {
       "symbol": "PCAR",
@@ -2156,7 +2079,7 @@
       "price_change_1d": 3.6,
       "price_change_5d": 4.78,
       "price_change_1mo": 10.46,
-      "total_volume": 3266539
+      "total_volume": 3379900
     },
     {
       "symbol": "NUE",
@@ -2167,7 +2090,7 @@
       "price_change_1d": 1.61,
       "price_change_5d": 5.86,
       "price_change_1mo": -5.31,
-      "total_volume": 1034064
+      "total_volume": 1047900
     },
     {
       "symbol": "BDX",
@@ -2178,7 +2101,7 @@
       "price_change_1d": -0.34,
       "price_change_5d": -2.77,
       "price_change_1mo": 8.32,
-      "total_volume": 1113478
+      "total_volume": 1113500
     },
     {
       "symbol": "OKE",
@@ -2189,7 +2112,7 @@
       "price_change_1d": -0.79,
       "price_change_5d": 4.84,
       "price_change_1mo": -2.04,
-      "total_volume": 2240321
+      "total_volume": 2460200
     },
     {
       "symbol": "O",
@@ -2200,18 +2123,18 @@
       "price_change_1d": 0.44,
       "price_change_5d": -0.63,
       "price_change_1mo": 3.98,
-      "total_volume": 5388189
+      "total_volume": 6682200
     },
     {
       "symbol": "IDXX",
       "name": "Idexx Laboratories",
       "sector": "Health Care",
-      "current_price": 712.04,
-      "market_cap": 56099364715.48004,
+      "current_price": 712.05,
+      "market_cap": 56099759031.5036,
       "price_change_1d": -1.23,
-      "price_change_5d": 0.36,
+      "price_change_5d": 0.37,
       "price_change_1mo": 6.02,
-      "total_volume": 500549
+      "total_volume": 501200
     },
     {
       "symbol": "AME",
@@ -2222,7 +2145,7 @@
       "price_change_1d": 0.39,
       "price_change_5d": 6.86,
       "price_change_1mo": 0.49,
-      "total_volume": 976046
+      "total_volume": 979300
     },
     {
       "symbol": "GRMN",
@@ -2233,7 +2156,7 @@
       "price_change_1d": 1.0,
       "price_change_5d": 3.39,
       "price_change_1mo": 5.44,
-      "total_volume": 607796
+      "total_volume": 607800
     },
     {
       "symbol": "TFC",
@@ -2244,7 +2167,7 @@
       "price_change_1d": -1.86,
       "price_change_5d": -3.11,
       "price_change_1mo": -6.54,
-      "total_volume": 7330893
+      "total_volume": 7330900
     },
     {
       "symbol": "DAL",
@@ -2255,7 +2178,7 @@
       "price_change_1d": 1.56,
       "price_change_5d": 1.27,
       "price_change_1mo": 0.7,
-      "total_volume": 3957030
+      "total_volume": 3965200
     },
     {
       "symbol": "OXY",
@@ -2266,7 +2189,7 @@
       "price_change_1d": -1.93,
       "price_change_5d": 1.95,
       "price_change_1mo": -9.42,
-      "total_volume": 5515364
+      "total_volume": 5958700
     },
     {
       "symbol": "NKE",
@@ -2277,7 +2200,7 @@
       "price_change_1d": 1.72,
       "price_change_5d": -0.48,
       "price_change_1mo": -6.74,
-      "total_volume": 20260562
+      "total_volume": 22478500
     },
     {
       "symbol": "SRE",
@@ -2288,7 +2211,7 @@
       "price_change_1d": 1.55,
       "price_change_5d": 3.44,
       "price_change_1mo": -4.84,
-      "total_volume": 5039868
+      "total_volume": 5355300
     },
     {
       "symbol": "ETR",
@@ -2299,7 +2222,7 @@
       "price_change_1d": 0.42,
       "price_change_5d": 2.62,
       "price_change_1mo": 0.85,
-      "total_volume": 4141501
+      "total_volume": 4141500
     },
     {
       "symbol": "HUM",
@@ -2310,29 +2233,29 @@
       "price_change_1d": -0.11,
       "price_change_5d": 6.21,
       "price_change_1mo": 5.2,
-      "total_volume": 1560287
+      "total_volume": 1662500
     },
     {
       "symbol": "KEYS",
       "name": "Keysight Technologies",
       "sector": "Information Technology",
-      "current_price": 303.22,
+      "current_price": 303.03,
       "market_cap": 51484796792.60254,
-      "price_change_1d": 1.46,
-      "price_change_5d": 13.27,
-      "price_change_1mo": 1.43,
-      "total_volume": 1228335
+      "price_change_1d": 1.39,
+      "price_change_5d": 13.2,
+      "price_change_1mo": 1.37,
+      "total_volume": 1242500
     },
     {
       "symbol": "CVNA",
       "name": "Carvana",
       "sector": "Consumer Discretionary",
-      "current_price": 71.05,
-      "market_cap": 51348813787.79732,
-      "price_change_1d": -2.2,
-      "price_change_5d": 4.73,
-      "price_change_1mo": -1.32,
-      "total_volume": 4831086
+      "current_price": 71.04,
+      "market_cap": 51341585106.464195,
+      "price_change_1d": -2.22,
+      "price_change_5d": 4.72,
+      "price_change_1mo": -1.33,
+      "total_volume": 5817000
     },
     {
       "symbol": "A",
@@ -2343,7 +2266,7 @@
       "price_change_1d": -1.19,
       "price_change_5d": 1.84,
       "price_change_1mo": 5.66,
-      "total_volume": 1372103
+      "total_volume": 1597500
     },
     {
       "symbol": "AZO",
@@ -2354,7 +2277,7 @@
       "price_change_1d": -0.58,
       "price_change_5d": -7.28,
       "price_change_1mo": -2.96,
-      "total_volume": 119205
+      "total_volume": 123200
     },
     {
       "symbol": "FANG",
@@ -2365,7 +2288,7 @@
       "price_change_1d": -3.34,
       "price_change_5d": 0.75,
       "price_change_1mo": -8.54,
-      "total_volume": 1536179
+      "total_volume": 1536300
     },
     {
       "symbol": "LHX",
@@ -2376,7 +2299,7 @@
       "price_change_1d": 1.26,
       "price_change_5d": 3.03,
       "price_change_1mo": -3.28,
-      "total_volume": 921531
+      "total_volume": 921600
     },
     {
       "symbol": "KDP",
@@ -2387,7 +2310,7 @@
       "price_change_1d": -0.37,
       "price_change_5d": -1.8,
       "price_change_1mo": -4.97,
-      "total_volume": 19620130
+      "total_volume": 20694000
     },
     {
       "symbol": "DVN",
@@ -2398,7 +2321,7 @@
       "price_change_1d": -2.99,
       "price_change_5d": 2.29,
       "price_change_1mo": -10.71,
-      "total_volume": 11019858
+      "total_volume": 11305200
     },
     {
       "symbol": "ADSK",
@@ -2409,7 +2332,7 @@
       "price_change_1d": -3.96,
       "price_change_5d": -3.93,
       "price_change_1mo": -8.07,
-      "total_volume": 1983806
+      "total_volume": 2084400
     },
     {
       "symbol": "BKR",
@@ -2420,7 +2343,7 @@
       "price_change_1d": 0.43,
       "price_change_5d": 6.58,
       "price_change_1mo": -6.42,
-      "total_volume": 4642578
+      "total_volume": 4698500
     },
     {
       "symbol": "CMG",
@@ -2431,7 +2354,7 @@
       "price_change_1d": 1.55,
       "price_change_5d": 3.21,
       "price_change_1mo": 17.29,
-      "total_volume": 9793219
+      "total_volume": 9894900
     },
     {
       "symbol": "PYPL",
@@ -2442,7 +2365,7 @@
       "price_change_1d": -1.63,
       "price_change_5d": 0.38,
       "price_change_1mo": -1.28,
-      "total_volume": 8640760
+      "total_volume": 8647500
     },
     {
       "symbol": "ROP",
@@ -2453,7 +2376,7 @@
       "price_change_1d": -0.61,
       "price_change_5d": 0.5,
       "price_change_1mo": 1.24,
-      "total_volume": 475683
+      "total_volume": 475800
     },
     {
       "symbol": "EXC",
@@ -2464,7 +2387,7 @@
       "price_change_1d": 0.3,
       "price_change_5d": -0.54,
       "price_change_1mo": -0.41,
-      "total_volume": 7827319
+      "total_volume": 7985000
     },
     {
       "symbol": "EBAY",
@@ -2475,7 +2398,7 @@
       "price_change_1d": -1.52,
       "price_change_5d": -7.05,
       "price_change_1mo": -11.2,
-      "total_volume": 6402062
+      "total_volume": 6403000
     },
     {
       "symbol": "MSCI",
@@ -2486,7 +2409,7 @@
       "price_change_1d": -1.75,
       "price_change_5d": 3.67,
       "price_change_1mo": 3.31,
-      "total_volume": 654358
+      "total_volume": 654500
     },
     {
       "symbol": "CARR",
@@ -2497,7 +2420,7 @@
       "price_change_1d": 3.31,
       "price_change_5d": 4.71,
       "price_change_1mo": 2.3,
-      "total_volume": 5567898
+      "total_volume": 5568000
     },
     {
       "symbol": "BIIB",
@@ -2508,7 +2431,7 @@
       "price_change_1d": 18.71,
       "price_change_5d": 17.9,
       "price_change_1mo": 23.79,
-      "total_volume": 5833097
+      "total_volume": 5835400
     },
     {
       "symbol": "F",
@@ -2519,7 +2442,7 @@
       "price_change_1d": -1.31,
       "price_change_5d": -6.98,
       "price_change_1mo": -9.07,
-      "total_volume": 62885377
+      "total_volume": 66261800
     },
     {
       "symbol": "FITB",
@@ -2530,7 +2453,7 @@
       "price_change_1d": -2.03,
       "price_change_5d": -3.75,
       "price_change_1mo": -9.46,
-      "total_volume": 9626113
+      "total_volume": 9628900
     },
     {
       "symbol": "ED",
@@ -2541,7 +2464,7 @@
       "price_change_1d": 0.85,
       "price_change_5d": 0.02,
       "price_change_1mo": 2.37,
-      "total_volume": 2181206
+      "total_volume": 2193800
     },
     {
       "symbol": "STT",
@@ -2552,7 +2475,7 @@
       "price_change_1d": -1.3,
       "price_change_5d": 1.36,
       "price_change_1mo": -2.99,
-      "total_volume": 1273262
+      "total_volume": 1303200
     },
     {
       "symbol": "ROK",
@@ -2563,7 +2486,7 @@
       "price_change_1d": 1.59,
       "price_change_5d": 5.72,
       "price_change_1mo": -7.22,
-      "total_volume": 570858
+      "total_volume": 601200
     },
     {
       "symbol": "LYV",
@@ -2574,7 +2497,7 @@
       "price_change_1d": -0.58,
       "price_change_5d": 4.22,
       "price_change_1mo": 6.92,
-      "total_volume": 1701638
+      "total_volume": 1918000
     },
     {
       "symbol": "FIX",
@@ -2585,7 +2508,7 @@
       "price_change_1d": 0.58,
       "price_change_5d": 13.74,
       "price_change_1mo": 4.3,
-      "total_volume": 365310
+      "total_volume": 365500
     },
     {
       "symbol": "AMP",
@@ -2596,7 +2519,7 @@
       "price_change_1d": -0.26,
       "price_change_5d": -1.17,
       "price_change_1mo": -0.71,
-      "total_volume": 368205
+      "total_volume": 369700
     },
     {
       "symbol": "IQV",
@@ -2607,7 +2530,7 @@
       "price_change_1d": -0.16,
       "price_change_5d": 3.83,
       "price_change_1mo": 0.89,
-      "total_volume": 1275953
+      "total_volume": 1321700
     },
     {
       "symbol": "TTWO",
@@ -2618,7 +2541,7 @@
       "price_change_1d": -4.62,
       "price_change_5d": 0.82,
       "price_change_1mo": 19.31,
-      "total_volume": 4269332
+      "total_volume": 4275300
     },
     {
       "symbol": "EL",
@@ -2629,7 +2552,7 @@
       "price_change_1d": -1.35,
       "price_change_5d": 6.28,
       "price_change_1mo": 11.19,
-      "total_volume": 2501106
+      "total_volume": 2501400
     },
     {
       "symbol": "CIEN",
@@ -2640,7 +2563,7 @@
       "price_change_1d": 0.71,
       "price_change_5d": 20.85,
       "price_change_1mo": 3.19,
-      "total_volume": 2172885
+      "total_volume": 2178800
     },
     {
       "symbol": "AIG",
@@ -2651,7 +2574,7 @@
       "price_change_1d": -2.36,
       "price_change_5d": -3.25,
       "price_change_1mo": -3.45,
-      "total_volume": 2854744
+      "total_volume": 2864800
     },
     {
       "symbol": "PAYX",
@@ -2662,7 +2585,7 @@
       "price_change_1d": -0.62,
       "price_change_5d": -2.69,
       "price_change_1mo": -0.16,
-      "total_volume": 1396759
+      "total_volume": 1397200
     },
     {
       "symbol": "PRU",
@@ -2673,7 +2596,7 @@
       "price_change_1d": -1.33,
       "price_change_5d": -0.71,
       "price_change_1mo": 2.1,
-      "total_volume": 1525437
+      "total_volume": 1525500
     },
     {
       "symbol": "SYY",
@@ -2684,7 +2607,7 @@
       "price_change_1d": 0.51,
       "price_change_5d": 0.48,
       "price_change_1mo": 0.51,
-      "total_volume": 2245153
+      "total_volume": 2245200
     },
     {
       "symbol": "KR",
@@ -2695,7 +2618,7 @@
       "price_change_1d": 1.21,
       "price_change_5d": -2.98,
       "price_change_1mo": -0.34,
-      "total_volume": 10950227
+      "total_volume": 10956700
     },
     {
       "symbol": "MLM",
@@ -2706,7 +2629,7 @@
       "price_change_1d": 3.61,
       "price_change_5d": 4.75,
       "price_change_1mo": 1.77,
-      "total_volume": 1028669
+      "total_volume": 1059900
     },
     {
       "symbol": "TER",
@@ -2717,7 +2640,7 @@
       "price_change_1d": 5.78,
       "price_change_5d": 20.16,
       "price_change_1mo": -2.27,
-      "total_volume": 3569345
+      "total_volume": 3573700
     },
     {
       "symbol": "CCL",
@@ -2728,7 +2651,7 @@
       "price_change_1d": 0.68,
       "price_change_5d": 5.0,
       "price_change_1mo": -1.66,
-      "total_volume": 10801590
+      "total_volume": 10813100
     },
     {
       "symbol": "DHI",
@@ -2739,7 +2662,7 @@
       "price_change_1d": -0.43,
       "price_change_5d": -6.23,
       "price_change_1mo": -3.48,
-      "total_volume": 1587587
+      "total_volume": 1602800
     },
     {
       "symbol": "CBRE",
@@ -2750,7 +2673,7 @@
       "price_change_1d": -0.52,
       "price_change_5d": -1.84,
       "price_change_1mo": -1.02,
-      "total_volume": 1460199
+      "total_volume": 1460200
     },
     {
       "symbol": "CBOE",
@@ -2761,7 +2684,7 @@
       "price_change_1d": 0.24,
       "price_change_5d": 5.35,
       "price_change_1mo": 6.13,
-      "total_volume": 637864
+      "total_volume": 637900
     },
     {
       "symbol": "PEG",
@@ -2772,7 +2695,7 @@
       "price_change_1d": 0.31,
       "price_change_5d": 2.14,
       "price_change_1mo": 3.25,
-      "total_volume": 2429496
+      "total_volume": 3639700
     },
     {
       "symbol": "ODFL",
@@ -2783,7 +2706,7 @@
       "price_change_1d": 0.74,
       "price_change_5d": 6.33,
       "price_change_1mo": 5.39,
-      "total_volume": 1943400
+      "total_volume": 2069000
     },
     {
       "symbol": "FOXA",
@@ -2794,7 +2717,7 @@
       "price_change_1d": -1.26,
       "price_change_5d": 3.87,
       "price_change_1mo": 6.96,
-      "total_volume": 2822117
+      "total_volume": 3766200
     },
     {
       "symbol": "GEHC",
@@ -2805,18 +2728,18 @@
       "price_change_1d": -0.72,
       "price_change_5d": -0.73,
       "price_change_1mo": 3.98,
-      "total_volume": 2529175
+      "total_volume": 2530800
     },
     {
       "symbol": "MCHP",
       "name": "Microchip Technology",
       "sector": "Information Technology",
-      "current_price": 66.83,
-      "market_cap": 36373185612.29339,
-      "price_change_1d": 8.09,
-      "price_change_5d": 15.91,
-      "price_change_1mo": -11.46,
-      "total_volume": 15068916
+      "current_price": 66.84,
+      "market_cap": 36375905235.67355,
+      "price_change_1d": 8.1,
+      "price_change_5d": 15.92,
+      "price_change_1mo": -11.45,
+      "total_volume": 15124300
     },
     {
       "symbol": "HIG",
@@ -2827,7 +2750,7 @@
       "price_change_1d": -1.81,
       "price_change_5d": -3.56,
       "price_change_1mo": -0.53,
-      "total_volume": 1339150
+      "total_volume": 1675800
     },
     {
       "symbol": "HSY",
@@ -2838,7 +2761,7 @@
       "price_change_1d": -0.56,
       "price_change_5d": -3.07,
       "price_change_1mo": 4.2,
-      "total_volume": 3764705
+      "total_volume": 3773100
     },
     {
       "symbol": "UAL",
@@ -2849,7 +2772,7 @@
       "price_change_1d": 1.83,
       "price_change_5d": 4.24,
       "price_change_1mo": -0.27,
-      "total_volume": 2862826
+      "total_volume": 2863600
     },
     {
       "symbol": "CCI",
@@ -2860,7 +2783,7 @@
       "price_change_1d": -1.05,
       "price_change_5d": -0.99,
       "price_change_1mo": -4.86,
-      "total_volume": 2230512
+      "total_volume": 2230800
     },
     {
       "symbol": "IBKR",
@@ -2871,7 +2794,7 @@
       "price_change_1d": 0.7,
       "price_change_5d": 3.42,
       "price_change_1mo": 3.3,
-      "total_volume": 3796171
+      "total_volume": 3800600
     },
     {
       "symbol": "NTAP",
@@ -2882,7 +2805,7 @@
       "price_change_1d": 4.56,
       "price_change_5d": 6.18,
       "price_change_1mo": -5.44,
-      "total_volume": 3663211
+      "total_volume": 3664600
     },
     {
       "symbol": "IR",
@@ -2893,7 +2816,7 @@
       "price_change_1d": 0.44,
       "price_change_5d": 6.41,
       "price_change_1mo": 6.96,
-      "total_volume": 3833727
+      "total_volume": 3833800
     },
     {
       "symbol": "ACGL",
@@ -2904,7 +2827,7 @@
       "price_change_1d": -1.76,
       "price_change_5d": -5.38,
       "price_change_1mo": -4.53,
-      "total_volume": 1399748
+      "total_volume": 1430300
     },
     {
       "symbol": "MTD",
@@ -2915,7 +2838,7 @@
       "price_change_1d": 0.28,
       "price_change_5d": 1.99,
       "price_change_1mo": 1.16,
-      "total_volume": 127997
+      "total_volume": 136000
     },
     {
       "symbol": "EXR",
@@ -2926,7 +2849,7 @@
       "price_change_1d": 0.83,
       "price_change_5d": -0.46,
       "price_change_1mo": 2.99,
-      "total_volume": 848780
+      "total_volume": 1004500
     },
     {
       "symbol": "RMD",
@@ -2937,7 +2860,7 @@
       "price_change_1d": -0.6,
       "price_change_5d": -4.35,
       "price_change_1mo": 1.16,
-      "total_volume": 789575
+      "total_volume": 832100
     },
     {
       "symbol": "PCG",
@@ -2948,7 +2871,18 @@
       "price_change_1d": 0.0,
       "price_change_5d": 2.66,
       "price_change_1mo": 10.24,
-      "total_volume": 34250920
+      "total_volume": 34287800
+    },
+    {
+      "symbol": "EQT",
+      "name": "EQT Corporation",
+      "sector": "Energy",
+      "current_price": 51.39,
+      "market_cap": 32146984723.11493,
+      "price_change_1d": -2.69,
+      "price_change_5d": -0.27,
+      "price_change_1mo": -6.0,
+      "total_volume": 8716800
     },
     {
       "symbol": "CNC",
@@ -2959,18 +2893,7 @@
       "price_change_1d": 0.4,
       "price_change_5d": 0.26,
       "price_change_1mo": -2.43,
-      "total_volume": 3917655
-    },
-    {
-      "symbol": "EQT",
-      "name": "EQT Corporation",
-      "sector": "Energy",
-      "current_price": 51.37,
-      "market_cap": 32134473448.201126,
-      "price_change_1d": -2.73,
-      "price_change_5d": -0.31,
-      "price_change_1mo": -6.03,
-      "total_volume": 8713147
+      "total_volume": 3918300
     },
     {
       "symbol": "STLD",
@@ -2981,7 +2904,7 @@
       "price_change_1d": 1.61,
       "price_change_5d": 3.79,
       "price_change_1mo": -10.65,
-      "total_volume": 807704
+      "total_volume": 832500
     },
     {
       "symbol": "ADM",
@@ -2992,7 +2915,7 @@
       "price_change_1d": -0.12,
       "price_change_5d": 0.86,
       "price_change_1mo": -10.6,
-      "total_volume": 2525584
+      "total_volume": 2526600
     },
     {
       "symbol": "ARES",
@@ -3003,7 +2926,7 @@
       "price_change_1d": 2.1,
       "price_change_5d": 4.63,
       "price_change_1mo": 5.4,
-      "total_volume": 1208959
+      "total_volume": 1212100
     },
     {
       "symbol": "IRM",
@@ -3014,7 +2937,7 @@
       "price_change_1d": -0.41,
       "price_change_5d": 2.64,
       "price_change_1mo": -7.27,
-      "total_volume": 1514868
+      "total_volume": 1770700
     },
     {
       "symbol": "AEE",
@@ -3025,7 +2948,7 @@
       "price_change_1d": -0.37,
       "price_change_5d": -0.56,
       "price_change_1mo": 2.53,
-      "total_volume": 2982375
+      "total_volume": 2982400
     },
     {
       "symbol": "TDY",
@@ -3036,7 +2959,7 @@
       "price_change_1d": 2.25,
       "price_change_5d": 8.69,
       "price_change_1mo": 3.62,
-      "total_volume": 384993
+      "total_volume": 385700
     },
     {
       "symbol": "RJF",
@@ -3047,7 +2970,7 @@
       "price_change_1d": 0.59,
       "price_change_5d": -0.45,
       "price_change_1mo": -0.12,
-      "total_volume": 1154989
+      "total_volume": 1155700
     },
     {
       "symbol": "AWK",
@@ -3058,7 +2981,7 @@
       "price_change_1d": 1.24,
       "price_change_5d": 1.6,
       "price_change_1mo": 5.96,
-      "total_volume": 1469633
+      "total_volume": 1469800
     },
     {
       "symbol": "NTRS",
@@ -3069,7 +2992,7 @@
       "price_change_1d": -1.28,
       "price_change_5d": 1.4,
       "price_change_1mo": -0.17,
-      "total_volume": 877971
+      "total_volume": 985400
     },
     {
       "symbol": "LH",
@@ -3080,7 +3003,7 @@
       "price_change_1d": -1.17,
       "price_change_5d": 2.07,
       "price_change_1mo": 6.11,
-      "total_volume": 577251
+      "total_volume": 586200
     },
     {
       "symbol": "EME",
@@ -3091,7 +3014,7 @@
       "price_change_1d": 0.7,
       "price_change_5d": 10.03,
       "price_change_1mo": 1.32,
-      "total_volume": 319334
+      "total_volume": 339400
     },
     {
       "symbol": "KHC",
@@ -3102,7 +3025,7 @@
       "price_change_1d": -0.39,
       "price_change_5d": -4.0,
       "price_change_1mo": 2.09,
-      "total_volume": 17518242
+      "total_volume": 17958200
     },
     {
       "symbol": "EXPE",
@@ -3113,7 +3036,7 @@
       "price_change_1d": -0.58,
       "price_change_5d": 4.85,
       "price_change_1mo": -15.23,
-      "total_volume": 922828
+      "total_volume": 924700
     },
     {
       "symbol": "MTB",
@@ -3124,7 +3047,7 @@
       "price_change_1d": -1.59,
       "price_change_5d": -2.49,
       "price_change_1mo": -6.37,
-      "total_volume": 1074161
+      "total_volume": 1074200
     },
     {
       "symbol": "OTIS",
@@ -3135,7 +3058,7 @@
       "price_change_1d": -0.58,
       "price_change_5d": -0.61,
       "price_change_1mo": 0.64,
-      "total_volume": 2546213
+      "total_volume": 2546200
     },
     {
       "symbol": "CPAY",
@@ -3146,18 +3069,18 @@
       "price_change_1d": 0.13,
       "price_change_5d": 2.03,
       "price_change_1mo": 13.26,
-      "total_volume": 472078
+      "total_volume": 472100
     },
     {
       "symbol": "DG",
       "name": "Dollar General",
       "sector": "Consumer Staples",
-      "current_price": 133.97,
+      "current_price": 134.02,
       "market_cap": 29567063138.376617,
-      "price_change_1d": 0.49,
-      "price_change_5d": -3.81,
-      "price_change_1mo": -1.33,
-      "total_volume": 5274854
+      "price_change_1d": 0.53,
+      "price_change_5d": -3.77,
+      "price_change_1mo": -1.3,
+      "total_volume": 5312600
     },
     {
       "symbol": "ATO",
@@ -3168,7 +3091,7 @@
       "price_change_1d": 0.64,
       "price_change_5d": -0.03,
       "price_change_1mo": -0.18,
-      "total_volume": 981443
+      "total_volume": 986500
     },
     {
       "symbol": "AXON",
@@ -3179,7 +3102,7 @@
       "price_change_1d": 1.58,
       "price_change_5d": 5.1,
       "price_change_1mo": -15.25,
-      "total_volume": 1481356
+      "total_volume": 1484000
     },
     {
       "symbol": "FISV",
@@ -3190,18 +3113,7 @@
       "price_change_1d": -3.6,
       "price_change_5d": -7.76,
       "price_change_1mo": 6.18,
-      "total_volume": 9616809
-    },
-    {
-      "symbol": "VLTO",
-      "name": "Veralto",
-      "sector": "Industrials",
-      "current_price": 119.74,
-      "market_cap": 29113801486.353027,
-      "price_change_1d": -0.26,
-      "price_change_5d": -0.37,
-      "price_change_1mo": 3.49,
-      "total_volume": 1118669
+      "total_volume": 9625200
     },
     {
       "symbol": "DGX",
@@ -3212,7 +3124,7 @@
       "price_change_1d": -1.81,
       "price_change_5d": -0.41,
       "price_change_1mo": 5.48,
-      "total_volume": 1410483
+      "total_volume": 1438500
     },
     {
       "symbol": "CTSH",
@@ -3223,7 +3135,7 @@
       "price_change_1d": 1.28,
       "price_change_5d": 2.18,
       "price_change_1mo": -0.08,
-      "total_volume": 3674978
+      "total_volume": 3675400
     },
     {
       "symbol": "HBAN",
@@ -3234,7 +3146,7 @@
       "price_change_1d": -2.25,
       "price_change_5d": -3.63,
       "price_change_1mo": -10.43,
-      "total_volume": 20808519
+      "total_volume": 20808900
     },
     {
       "symbol": "DTE",
@@ -3245,7 +3157,7 @@
       "price_change_1d": -0.42,
       "price_change_5d": 0.7,
       "price_change_1mo": 2.12,
-      "total_volume": 908845
+      "total_volume": 911900
     },
     {
       "symbol": "CINF",
@@ -3256,7 +3168,7 @@
       "price_change_1d": -1.49,
       "price_change_5d": -2.99,
       "price_change_1mo": 1.52,
-      "total_volume": 472629
+      "total_volume": 485200
     },
     {
       "symbol": "HPQ",
@@ -3267,7 +3179,7 @@
       "price_change_1d": -0.76,
       "price_change_5d": 1.25,
       "price_change_1mo": 10.94,
-      "total_volume": 13757451
+      "total_volume": 13762300
     },
     {
       "symbol": "DOV",
@@ -3278,7 +3190,7 @@
       "price_change_1d": -0.19,
       "price_change_5d": 3.38,
       "price_change_1mo": -1.68,
-      "total_volume": 911471
+      "total_volume": 911700
     },
     {
       "symbol": "ON",
@@ -3289,7 +3201,7 @@
       "price_change_1d": 2.57,
       "price_change_5d": 14.52,
       "price_change_1mo": 2.05,
-      "total_volume": 8338819
+      "total_volume": 8844000
     },
     {
       "symbol": "CNP",
@@ -3300,7 +3212,7 @@
       "price_change_1d": 0.87,
       "price_change_5d": 3.47,
       "price_change_1mo": -1.42,
-      "total_volume": 5996638
+      "total_volume": 5996900
     },
     {
       "symbol": "FE",
@@ -3311,7 +3223,7 @@
       "price_change_1d": 0.15,
       "price_change_5d": -0.9,
       "price_change_1mo": 0.06,
-      "total_volume": 4604395
+      "total_volume": 4645400
     },
     {
       "symbol": "DRI",
@@ -3322,7 +3234,7 @@
       "price_change_1d": -0.33,
       "price_change_5d": 1.17,
       "price_change_1mo": 9.49,
-      "total_volume": 721548
+      "total_volume": 762400
     },
     {
       "symbol": "DLTR",
@@ -3333,7 +3245,7 @@
       "price_change_1d": 0.48,
       "price_change_5d": -2.5,
       "price_change_1mo": 7.07,
-      "total_volume": 1792498
+      "total_volume": 1820700
     },
     {
       "symbol": "PPG",
@@ -3344,7 +3256,7 @@
       "price_change_1d": 0.57,
       "price_change_5d": -0.16,
       "price_change_1mo": 0.21,
-      "total_volume": 1023970
+      "total_volume": 1071000
     },
     {
       "symbol": "ULTA",
@@ -3355,7 +3267,7 @@
       "price_change_1d": -1.96,
       "price_change_5d": -0.96,
       "price_change_1mo": -0.18,
-      "total_volume": 943950
+      "total_volume": 1022900
     },
     {
       "symbol": "ES",
@@ -3366,7 +3278,7 @@
       "price_change_1d": -0.86,
       "price_change_5d": -0.94,
       "price_change_1mo": 3.34,
-      "total_volume": 2676033
+      "total_volume": 2773200
     },
     {
       "symbol": "PPL",
@@ -3377,18 +3289,7 @@
       "price_change_1d": 0.31,
       "price_change_5d": 1.02,
       "price_change_1mo": -1.11,
-      "total_volume": 7238436
-    },
-    {
-      "symbol": "VICI",
-      "name": "Vici Properties",
-      "sector": "Real Estate",
-      "current_price": 24.43,
-      "market_cap": 26899521153.144653,
-      "price_change_1d": -0.33,
-      "price_change_5d": -2.75,
-      "price_change_1mo": -2.28,
-      "total_volume": 10532850
+      "total_volume": 7238600
     },
     {
       "symbol": "EXPD",
@@ -3399,7 +3300,7 @@
       "price_change_1d": 0.26,
       "price_change_5d": 5.35,
       "price_change_1mo": 4.1,
-      "total_volume": 1083490
+      "total_volume": 1086400
     },
     {
       "symbol": "CHD",
@@ -3410,7 +3311,7 @@
       "price_change_1d": 0.54,
       "price_change_5d": 0.15,
       "price_change_1mo": 3.03,
-      "total_volume": 2475827
+      "total_volume": 2550100
     },
     {
       "symbol": "DXCM",
@@ -3421,7 +3322,7 @@
       "price_change_1d": -15.92,
       "price_change_5d": -15.68,
       "price_change_1mo": -15.6,
-      "total_volume": 17377458
+      "total_volume": 17649700
     },
     {
       "symbol": "JBL",
@@ -3432,7 +3333,7 @@
       "price_change_1d": 0.66,
       "price_change_5d": 12.98,
       "price_change_1mo": -3.2,
-      "total_volume": 734265
+      "total_volume": 736400
     },
     {
       "symbol": "HAL",
@@ -3443,7 +3344,7 @@
       "price_change_1d": -2.14,
       "price_change_5d": 0.39,
       "price_change_1mo": -8.31,
-      "total_volume": 7026897
+      "total_volume": 7114900
     },
     {
       "symbol": "TPR",
@@ -3454,7 +3355,7 @@
       "price_change_1d": 0.24,
       "price_change_5d": 1.81,
       "price_change_1mo": 9.26,
-      "total_volume": 1578122
+      "total_volume": 1579600
     },
     {
       "symbol": "COIN",
@@ -3465,7 +3366,7 @@
       "price_change_1d": -9.92,
       "price_change_5d": -6.11,
       "price_change_1mo": -29.35,
-      "total_volume": 24543856
+      "total_volume": 25007100
     },
     {
       "symbol": "CPRT",
@@ -3476,7 +3377,7 @@
       "price_change_1d": -6.37,
       "price_change_5d": -16.28,
       "price_change_1mo": -13.03,
-      "total_volume": 14962485
+      "total_volume": 14992700
     },
     {
       "symbol": "Q",
@@ -3487,7 +3388,7 @@
       "price_change_1d": 3.88,
       "price_change_5d": 12.32,
       "price_change_1mo": 5.55,
-      "total_volume": 1612719
+      "total_volume": 1648900
     },
     {
       "symbol": "FOX",
@@ -3498,7 +3399,7 @@
       "price_change_1d": -1.26,
       "price_change_5d": 3.71,
       "price_change_1mo": 7.47,
-      "total_volume": 961392
+      "total_volume": 1201400
     },
     {
       "symbol": "GPN",
@@ -3509,18 +3410,7 @@
       "price_change_1d": 0.26,
       "price_change_5d": -0.46,
       "price_change_1mo": -4.06,
-      "total_volume": 1949028
-    },
-    {
-      "symbol": "VRSK",
-      "name": "Verisk Analytics",
-      "sector": "Industrials",
-      "current_price": 196.76,
-      "market_cap": 25241634704.221664,
-      "price_change_1d": -4.09,
-      "price_change_5d": -3.91,
-      "price_change_1mo": -2.35,
-      "total_volume": 1371685
+      "total_volume": 1949000
     },
     {
       "symbol": "OMC",
@@ -3531,7 +3421,7 @@
       "price_change_1d": -0.83,
       "price_change_5d": 1.73,
       "price_change_1mo": 9.86,
-      "total_volume": 1207415
+      "total_volume": 1207700
     },
     {
       "symbol": "CFG",
@@ -3542,7 +3432,7 @@
       "price_change_1d": -2.26,
       "price_change_5d": -2.87,
       "price_change_1mo": -7.61,
-      "total_volume": 5064546
+      "total_volume": 5069100
     },
     {
       "symbol": "BRO",
@@ -3553,7 +3443,7 @@
       "price_change_1d": -1.31,
       "price_change_5d": -3.6,
       "price_change_1mo": 5.46,
-      "total_volume": 2114347
+      "total_volume": 2114400
     },
     {
       "symbol": "STE",
@@ -3564,7 +3454,7 @@
       "price_change_1d": -0.99,
       "price_change_5d": -1.98,
       "price_change_1mo": 9.99,
-      "total_volume": 471792
+      "total_volume": 478900
     },
     {
       "symbol": "EIX",
@@ -3575,7 +3465,7 @@
       "price_change_1d": 1.05,
       "price_change_5d": 1.28,
       "price_change_1mo": 7.52,
-      "total_volume": 2362281
+      "total_volume": 2393300
     },
     {
       "symbol": "STZ",
@@ -3586,7 +3476,7 @@
       "price_change_1d": 0.5,
       "price_change_5d": 3.31,
       "price_change_1mo": 2.8,
-      "total_volume": 1176331
+      "total_volume": 1657200
     },
     {
       "symbol": "HUBB",
@@ -3608,7 +3498,7 @@
       "price_change_1d": 0.82,
       "price_change_5d": -4.08,
       "price_change_1mo": -2.23,
-      "total_volume": 1721012
+      "total_volume": 1738800
     },
     {
       "symbol": "RL",
@@ -3619,7 +3509,7 @@
       "price_change_1d": -1.08,
       "price_change_5d": 0.96,
       "price_change_1mo": 1.77,
-      "total_volume": 451371
+      "total_volume": 473400
     },
     {
       "symbol": "PHM",
@@ -3630,7 +3520,7 @@
       "price_change_1d": 0.0,
       "price_change_5d": -5.83,
       "price_change_1mo": -3.28,
-      "total_volume": 1546659
+      "total_volume": 1548600
     },
     {
       "symbol": "PFG",
@@ -3641,7 +3531,7 @@
       "price_change_1d": 0.39,
       "price_change_5d": 1.16,
       "price_change_1mo": -2.22,
-      "total_volume": 1197364
+      "total_volume": 1289400
     },
     {
       "symbol": "LUV",
@@ -3652,7 +3542,7 @@
       "price_change_1d": 1.88,
       "price_change_5d": 2.57,
       "price_change_1mo": 7.21,
-      "total_volume": 3325822
+      "total_volume": 3559600
     },
     {
       "symbol": "CDW",
@@ -3663,7 +3553,7 @@
       "price_change_1d": 4.56,
       "price_change_5d": 3.57,
       "price_change_1mo": 20.83,
-      "total_volume": 1483783
+      "total_volume": 1483800
     },
     {
       "symbol": "RF",
@@ -3674,7 +3564,7 @@
       "price_change_1d": -2.18,
       "price_change_5d": -3.56,
       "price_change_1mo": -7.53,
-      "total_volume": 13441783
+      "total_volume": 13442600
     },
     {
       "symbol": "LVS",
@@ -3685,7 +3575,7 @@
       "price_change_1d": -2.17,
       "price_change_5d": -10.49,
       "price_change_1mo": -6.83,
-      "total_volume": 7973917
+      "total_volume": 8011000
     },
     {
       "symbol": "TROW",
@@ -3696,7 +3586,7 @@
       "price_change_1d": 0.51,
       "price_change_5d": 0.96,
       "price_change_1mo": -1.24,
-      "total_volume": 1658516
+      "total_volume": 1660500
     },
     {
       "symbol": "JBHT",
@@ -3707,7 +3597,7 @@
       "price_change_1d": 0.6,
       "price_change_5d": 4.83,
       "price_change_1mo": 6.98,
-      "total_volume": 1006964
+      "total_volume": 1009800
     },
     {
       "symbol": "FFIV",
@@ -3718,7 +3608,7 @@
       "price_change_1d": 18.14,
       "price_change_5d": 23.61,
       "price_change_1mo": 20.75,
-      "total_volume": 2847253
+      "total_volume": 2852500
     },
     {
       "symbol": "CMS",
@@ -3729,7 +3619,7 @@
       "price_change_1d": -0.3,
       "price_change_5d": -1.05,
       "price_change_1mo": 0.94,
-      "total_volume": 2816113
+      "total_volume": 2816100
     },
     {
       "symbol": "SW",
@@ -3740,7 +3630,7 @@
       "price_change_1d": 2.31,
       "price_change_5d": 1.2,
       "price_change_1mo": -1.85,
-      "total_volume": 3690080
+      "total_volume": 3690300
     },
     {
       "symbol": "PKG",
@@ -3751,7 +3641,7 @@
       "price_change_1d": 1.14,
       "price_change_5d": -0.41,
       "price_change_1mo": -4.94,
-      "total_volume": 629200
+      "total_volume": 638900
     },
     {
       "symbol": "BBY",
@@ -3762,7 +3652,7 @@
       "price_change_1d": 0.59,
       "price_change_5d": 1.8,
       "price_change_1mo": 8.62,
-      "total_volume": 2236802
+      "total_volume": 2243900
     },
     {
       "symbol": "L",
@@ -3773,7 +3663,7 @@
       "price_change_1d": -0.99,
       "price_change_5d": -2.69,
       "price_change_1mo": -2.83,
-      "total_volume": 1090622
+      "total_volume": 1090600
     },
     {
       "symbol": "NRG",
@@ -3784,7 +3674,7 @@
       "price_change_1d": 1.1,
       "price_change_5d": 11.92,
       "price_change_1mo": 8.75,
-      "total_volume": 4152279
+      "total_volume": 4355100
     },
     {
       "symbol": "TSN",
@@ -3795,7 +3685,7 @@
       "price_change_1d": -0.3,
       "price_change_5d": -0.5,
       "price_change_1mo": 10.73,
-      "total_volume": 2900546
+      "total_volume": 3531800
     },
     {
       "symbol": "NI",
@@ -3806,7 +3696,7 @@
       "price_change_1d": -0.6,
       "price_change_5d": -0.67,
       "price_change_1mo": -0.11,
-      "total_volume": 5451883
+      "total_volume": 5519200
     },
     {
       "symbol": "PTC",
@@ -3817,7 +3707,7 @@
       "price_change_1d": -0.14,
       "price_change_5d": 0.31,
       "price_change_1mo": 1.18,
-      "total_volume": 1139945
+      "total_volume": 1204500
     },
     {
       "symbol": "IFF",
@@ -3828,7 +3718,7 @@
       "price_change_1d": 0.92,
       "price_change_5d": -1.44,
       "price_change_1mo": -10.31,
-      "total_volume": 1279179
+      "total_volume": 1294200
     },
     {
       "symbol": "DD",
@@ -3839,7 +3729,7 @@
       "price_change_1d": 2.21,
       "price_change_5d": 4.73,
       "price_change_1mo": 13.86,
-      "total_volume": 858894
+      "total_volume": 1173900
     },
     {
       "symbol": "DOW",
@@ -3850,7 +3740,7 @@
       "price_change_1d": 0.55,
       "price_change_5d": 0.08,
       "price_change_1mo": -13.15,
-      "total_volume": 8358325
+      "total_volume": 8443600
     },
     {
       "symbol": "SYF",
@@ -3861,7 +3751,7 @@
       "price_change_1d": -1.07,
       "price_change_5d": -3.17,
       "price_change_1mo": -12.97,
-      "total_volume": 2533230
+      "total_volume": 2534400
     },
     {
       "symbol": "EFX",
@@ -3872,7 +3762,7 @@
       "price_change_1d": -2.22,
       "price_change_5d": -4.64,
       "price_change_1mo": -7.74,
-      "total_volume": 1236907
+      "total_volume": 1292900
     },
     {
       "symbol": "EVRG",
@@ -3883,7 +3773,7 @@
       "price_change_1d": 0.09,
       "price_change_5d": 0.56,
       "price_change_1mo": 2.84,
-      "total_volume": 1549657
+      "total_volume": 1549800
     },
     {
       "symbol": "AMCR",
@@ -3894,7 +3784,7 @@
       "price_change_1d": 0.34,
       "price_change_5d": -1.61,
       "price_change_1mo": -7.47,
-      "total_volume": 2439186
+      "total_volume": 2439200
     },
     {
       "symbol": "KEY",
@@ -3905,7 +3795,7 @@
       "price_change_1d": -2.45,
       "price_change_5d": -2.73,
       "price_change_1mo": -8.48,
-      "total_volume": 17639766
+      "total_volume": 18288000
     },
     {
       "symbol": "FTV",
@@ -3916,7 +3806,7 @@
       "price_change_1d": 0.1,
       "price_change_5d": 2.97,
       "price_change_1mo": 1.84,
-      "total_volume": 2008606
+      "total_volume": 2009000
     },
     {
       "symbol": "BR",
@@ -3927,7 +3817,7 @@
       "price_change_1d": -1.76,
       "price_change_5d": -4.39,
       "price_change_1mo": -2.87,
-      "total_volume": 1416139
+      "total_volume": 1630100
     },
     {
       "symbol": "EXE",
@@ -3938,7 +3828,7 @@
       "price_change_1d": -1.79,
       "price_change_5d": -0.78,
       "price_change_1mo": -3.14,
-      "total_volume": 2206334
+      "total_volume": 2206400
     },
     {
       "symbol": "TSCO",
@@ -3949,7 +3839,7 @@
       "price_change_1d": 0.05,
       "price_change_5d": -6.49,
       "price_change_1mo": 7.58,
-      "total_volume": 7800948
+      "total_volume": 7801700
     },
     {
       "symbol": "SWKS",
@@ -3960,7 +3850,7 @@
       "price_change_1d": 6.0,
       "price_change_5d": -0.09,
       "price_change_1mo": -3.79,
-      "total_volume": 4485780
+      "total_volume": 4488600
     },
     {
       "symbol": "LNT",
@@ -3971,7 +3861,7 @@
       "price_change_1d": 0.68,
       "price_change_5d": 0.98,
       "price_change_1mo": 1.15,
-      "total_volume": 2151974
+      "total_volume": 2405000
     },
     {
       "symbol": "TPL",
@@ -3982,7 +3872,7 @@
       "price_change_1d": -0.13,
       "price_change_5d": 5.01,
       "price_change_1mo": -16.82,
-      "total_volume": 381608
+      "total_volume": 381600
     },
     {
       "symbol": "NDSN",
@@ -3993,7 +3883,7 @@
       "price_change_1d": 1.47,
       "price_change_5d": 5.47,
       "price_change_1mo": 3.36,
-      "total_volume": 302323
+      "total_volume": 320500
     },
     {
       "symbol": "LEN",
@@ -4004,7 +3894,7 @@
       "price_change_1d": -0.74,
       "price_change_5d": -9.07,
       "price_change_1mo": -13.29,
-      "total_volume": 3360660
+      "total_volume": 3379500
     },
     {
       "symbol": "GEN",
@@ -4015,7 +3905,7 @@
       "price_change_1d": -0.41,
       "price_change_5d": 3.81,
       "price_change_1mo": 5.22,
-      "total_volume": 8717011
+      "total_volume": 8720600
     },
     {
       "symbol": "SNA",
@@ -4026,7 +3916,7 @@
       "price_change_1d": 0.63,
       "price_change_5d": -0.75,
       "price_change_1mo": -1.25,
-      "total_volume": 382018
+      "total_volume": 382100
     },
     {
       "symbol": "SBAC",
@@ -4037,7 +3927,7 @@
       "price_change_1d": -2.0,
       "price_change_5d": -0.56,
       "price_change_1mo": -5.39,
-      "total_volume": 767572
+      "total_volume": 767600
     },
     {
       "symbol": "J",
@@ -4045,10 +3935,10 @@
       "sector": "Industrials",
       "current_price": 154.18,
       "market_cap": 17908274576.65924,
-      "price_change_1d": 1.49,
-      "price_change_5d": 5.97,
-      "price_change_1mo": -3.78,
-      "total_volume": 721668
+      "price_change_1d": 1.74,
+      "price_change_5d": 6.22,
+      "price_change_1mo": -3.55,
+      "total_volume": 737500
     },
     {
       "symbol": "RIVN",
@@ -4059,7 +3949,7 @@
       "price_change_1d": -0.57,
       "price_change_5d": 4.27,
       "price_change_1mo": -7.43,
-      "total_volume": 23155965
+      "total_volume": 23215600
     },
     {
       "symbol": "GIS",
@@ -4070,7 +3960,7 @@
       "price_change_1d": -1.19,
       "price_change_5d": -8.06,
       "price_change_1mo": -4.09,
-      "total_volume": 9779076
+      "total_volume": 9823700
     },
     {
       "symbol": "LYB",
@@ -4081,7 +3971,7 @@
       "price_change_1d": -1.06,
       "price_change_5d": -2.08,
       "price_change_1mo": -16.6,
-      "total_volume": 4883695
+      "total_volume": 5030600
     },
     {
       "symbol": "BG",
@@ -4092,7 +3982,7 @@
       "price_change_1d": -0.12,
       "price_change_5d": 5.08,
       "price_change_1mo": -0.97,
-      "total_volume": 1314307
+      "total_volume": 1314600
     },
     {
       "symbol": "BEN",
@@ -4103,7 +3993,7 @@
       "price_change_1d": 0.0,
       "price_change_5d": 3.27,
       "price_change_1mo": 8.54,
-      "total_volume": 2513682
+      "total_volume": 2513800
     },
     {
       "symbol": "ESS",
@@ -4114,7 +4004,7 @@
       "price_change_1d": 0.47,
       "price_change_5d": -1.85,
       "price_change_1mo": 3.19,
-      "total_volume": 447152
+      "total_volume": 448900
     },
     {
       "symbol": "ROL",
@@ -4125,7 +4015,7 @@
       "price_change_1d": -2.77,
       "price_change_5d": -4.14,
       "price_change_1mo": 2.83,
-      "total_volume": 4711371
+      "total_volume": 4711400
     },
     {
       "symbol": "CF",
@@ -4136,18 +4026,18 @@
       "price_change_1d": -0.92,
       "price_change_5d": 2.33,
       "price_change_1mo": 0.41,
-      "total_volume": 1666053
+      "total_volume": 1738700
     },
     {
       "symbol": "HST",
       "name": "Host Hotels & Resorts",
       "sector": "Real Estate",
       "current_price": 25.66,
-      "market_cap": 17577679266.724335,
-      "price_change_1d": 0.25,
-      "price_change_5d": 3.11,
-      "price_change_1mo": 0.33,
-      "total_volume": 7323019
+      "market_cap": 17581104472.03348,
+      "price_change_1d": 0.27,
+      "price_change_5d": 3.14,
+      "price_change_1mo": 0.35,
+      "total_volume": 7866600
     },
     {
       "symbol": "IEX",
@@ -4158,7 +4048,7 @@
       "price_change_1d": 0.41,
       "price_change_5d": 5.98,
       "price_change_1mo": 0.93,
-      "total_volume": 615990
+      "total_volume": 616000
     },
     {
       "symbol": "BALL",
@@ -4169,7 +4059,7 @@
       "price_change_1d": 0.09,
       "price_change_5d": -0.79,
       "price_change_1mo": -2.08,
-      "total_volume": 1380852
+      "total_volume": 1538800
     },
     {
       "symbol": "CHTR",
@@ -4180,7 +4070,7 @@
       "price_change_1d": -0.87,
       "price_change_5d": 2.51,
       "price_change_1mo": 30.66,
-      "total_volume": 1572894
+      "total_volume": 1572900
     },
     {
       "symbol": "CRL",
@@ -4191,7 +4081,7 @@
       "price_change_1d": -0.83,
       "price_change_5d": 8.27,
       "price_change_1mo": 6.2,
-      "total_volume": 781274
+      "total_volume": 781400
     },
     {
       "symbol": "LDOS",
@@ -4202,7 +4092,7 @@
       "price_change_1d": 6.71,
       "price_change_5d": 7.82,
       "price_change_1mo": -2.31,
-      "total_volume": 1221393
+      "total_volume": 1232900
     },
     {
       "symbol": "CHRW",
@@ -4213,7 +4103,7 @@
       "price_change_1d": 2.43,
       "price_change_5d": 2.02,
       "price_change_1mo": 14.79,
-      "total_volume": 2410565
+      "total_volume": 2411100
     },
     {
       "symbol": "SMCI",
@@ -4224,7 +4114,7 @@
       "price_change_1d": 1.37,
       "price_change_5d": 11.24,
       "price_change_1mo": -14.82,
-      "total_volume": 35971243
+      "total_volume": 36176400
     },
     {
       "symbol": "IP",
@@ -4235,7 +4125,7 @@
       "price_change_1d": 2.78,
       "price_change_5d": 0.28,
       "price_change_1mo": -11.0,
-      "total_volume": 7520026
+      "total_volume": 7568700
     },
     {
       "symbol": "GPC",
@@ -4246,7 +4136,7 @@
       "price_change_1d": 0.69,
       "price_change_5d": -0.84,
       "price_change_1mo": -1.42,
-      "total_volume": 1406442
+      "total_volume": 1406600
     },
     {
       "symbol": "KIM",
@@ -4257,7 +4147,7 @@
       "price_change_1d": 0.08,
       "price_change_5d": -2.5,
       "price_change_1mo": 1.32,
-      "total_volume": 6235979
+      "total_volume": 6254300
     },
     {
       "symbol": "MAS",
@@ -4268,7 +4158,7 @@
       "price_change_1d": 0.74,
       "price_change_5d": 0.09,
       "price_change_1mo": 4.59,
-      "total_volume": 1809270
+      "total_volume": 1809300
     },
     {
       "symbol": "TYL",
@@ -4279,7 +4169,7 @@
       "price_change_1d": -0.68,
       "price_change_5d": -0.54,
       "price_change_1mo": 3.48,
-      "total_volume": 455767
+      "total_volume": 460900
     },
     {
       "symbol": "FSLR",
@@ -4290,7 +4180,7 @@
       "price_change_1d": 0.92,
       "price_change_5d": 3.61,
       "price_change_1mo": -15.84,
-      "total_volume": 2028971
+      "total_volume": 2073500
     },
     {
       "symbol": "SWK",
@@ -4301,7 +4191,7 @@
       "price_change_1d": -2.23,
       "price_change_5d": 0.9,
       "price_change_1mo": 3.27,
-      "total_volume": 1841932
+      "total_volume": 1842200
     },
     {
       "symbol": "ALLE",
@@ -4312,7 +4202,7 @@
       "price_change_1d": 0.5,
       "price_change_5d": 0.28,
       "price_change_1mo": 0.53,
-      "total_volume": 928241
+      "total_volume": 1012300
     },
     {
       "symbol": "INVH",
@@ -4323,7 +4213,7 @@
       "price_change_1d": -1.47,
       "price_change_5d": -0.97,
       "price_change_1mo": 2.57,
-      "total_volume": 5160593
+      "total_volume": 5160800
     },
     {
       "symbol": "HAS",
@@ -4334,7 +4224,7 @@
       "price_change_1d": -1.01,
       "price_change_5d": 1.16,
       "price_change_1mo": -4.93,
-      "total_volume": 1604124
+      "total_volume": 1614700
     },
     {
       "symbol": "NWS",
@@ -4345,7 +4235,7 @@
       "price_change_1d": 0.42,
       "price_change_5d": -0.1,
       "price_change_1mo": -10.94,
-      "total_volume": 942604
+      "total_volume": 942600
     },
     {
       "symbol": "EG",
@@ -4356,7 +4246,7 @@
       "price_change_1d": -2.38,
       "price_change_5d": -3.8,
       "price_change_1mo": -0.14,
-      "total_volume": 462001
+      "total_volume": 462000
     },
     {
       "symbol": "AIZ",
@@ -4367,7 +4257,7 @@
       "price_change_1d": -1.14,
       "price_change_5d": -4.16,
       "price_change_1mo": 5.03,
-      "total_volume": 446862
+      "total_volume": 453200
     },
     {
       "symbol": "APA",
@@ -4378,7 +4268,7 @@
       "price_change_1d": -5.87,
       "price_change_5d": -0.62,
       "price_change_1mo": -7.41,
-      "total_volume": 5413853
+      "total_volume": 5417300
     },
     {
       "symbol": "NVR",
@@ -4389,7 +4279,7 @@
       "price_change_1d": -1.18,
       "price_change_5d": -6.15,
       "price_change_1mo": -9.87,
-      "total_volume": 37536
+      "total_volume": 39300
     },
     {
       "symbol": "TKO",
@@ -4400,7 +4290,7 @@
       "price_change_1d": 0.09,
       "price_change_5d": 6.54,
       "price_change_1mo": 10.17,
-      "total_volume": 1007981
+      "total_volume": 1008000
     },
     {
       "symbol": "AKAM",
@@ -4411,7 +4301,7 @@
       "price_change_1d": 6.81,
       "price_change_5d": 14.41,
       "price_change_1mo": 17.01,
-      "total_volume": 8790920
+      "total_volume": 8797800
     },
     {
       "symbol": "SOLV",
@@ -4422,7 +4312,7 @@
       "price_change_1d": 0.87,
       "price_change_5d": -1.9,
       "price_change_1mo": 0.88,
-      "total_volume": 1347004
+      "total_volume": 1676600
     },
     {
       "symbol": "ERIE",
@@ -4433,7 +4323,7 @@
       "price_change_1d": -1.03,
       "price_change_5d": -1.71,
       "price_change_1mo": 0.4,
-      "total_volume": 155659
+      "total_volume": 155700
     },
     {
       "symbol": "FICO",
@@ -4444,7 +4334,7 @@
       "price_change_1d": -3.12,
       "price_change_5d": -5.23,
       "price_change_1mo": -8.42,
-      "total_volume": 818956
+      "total_volume": 820400
     },
     {
       "symbol": "SJM",
@@ -4455,7 +4345,7 @@
       "price_change_1d": 0.52,
       "price_change_5d": 1.94,
       "price_change_1mo": 1.8,
-      "total_volume": 1469092
+      "total_volume": 1469300
     },
     {
       "symbol": "TXT",
@@ -4466,7 +4356,7 @@
       "price_change_1d": 0.49,
       "price_change_5d": 3.45,
       "price_change_1mo": -5.49,
-      "total_volume": 2413506
+      "total_volume": 2413600
     },
     {
       "symbol": "DOC",
@@ -4477,7 +4367,7 @@
       "price_change_1d": 0.2,
       "price_change_5d": -0.77,
       "price_change_1mo": 6.03,
-      "total_volume": 4885644
+      "total_volume": 5959800
     },
     {
       "symbol": "AVY",
@@ -4488,7 +4378,7 @@
       "price_change_1d": 0.22,
       "price_change_5d": -2.65,
       "price_change_1mo": -0.24,
-      "total_volume": 419068
+      "total_volume": 419100
     },
     {
       "symbol": "GNRC",
@@ -4499,7 +4389,7 @@
       "price_change_1d": 2.1,
       "price_change_5d": 15.09,
       "price_change_1mo": 16.2,
-      "total_volume": 598362
+      "total_volume": 598800
     },
     {
       "symbol": "NWSA",
@@ -4510,7 +4400,7 @@
       "price_change_1d": -0.5,
       "price_change_5d": -0.96,
       "price_change_1mo": -13.0,
-      "total_volume": 2838019
+      "total_volume": 2897600
     },
     {
       "symbol": "REG",
@@ -4521,7 +4411,7 @@
       "price_change_1d": 0.4,
       "price_change_5d": -0.62,
       "price_change_1mo": -0.7,
-      "total_volume": 2368747
+      "total_volume": 2381300
     },
     {
       "symbol": "MAA",
@@ -4532,7 +4422,7 @@
       "price_change_1d": 0.33,
       "price_change_5d": -0.17,
       "price_change_1mo": -0.79,
-      "total_volume": 1068710
+      "total_volume": 1068700
     },
     {
       "symbol": "BF-B",
@@ -4543,7 +4433,7 @@
       "price_change_1d": 1.72,
       "price_change_5d": -0.03,
       "price_change_1mo": -1.3,
-      "total_volume": 5322462
+      "total_volume": 5322600
     },
     {
       "symbol": "CLX",
@@ -4554,7 +4444,7 @@
       "price_change_1d": 1.66,
       "price_change_5d": 0.95,
       "price_change_1mo": 24.57,
-      "total_volume": 2029170
+      "total_volume": 2045200
     },
     {
       "symbol": "FIS",
@@ -4565,7 +4455,7 @@
       "price_change_1d": -2.9,
       "price_change_5d": -5.46,
       "price_change_1mo": -34.92,
-      "total_volume": 9696236
+      "total_volume": 10173300
     },
     {
       "symbol": "BAX",
@@ -4576,7 +4466,7 @@
       "price_change_1d": 0.74,
       "price_change_5d": -4.62,
       "price_change_1mo": 7.35,
-      "total_volume": 6299119
+      "total_volume": 6299400
     },
     {
       "symbol": "CSGP",
@@ -4587,7 +4477,7 @@
       "price_change_1d": 0.03,
       "price_change_5d": -4.29,
       "price_change_1mo": 2.33,
-      "total_volume": 5816430
+      "total_volume": 5817200
     },
     {
       "symbol": "MKC",
@@ -4598,7 +4488,7 @@
       "price_change_1d": 0.65,
       "price_change_5d": -2.97,
       "price_change_1mo": -0.92,
-      "total_volume": 3665185
+      "total_volume": 3723600
     },
     {
       "symbol": "IVZ",
@@ -4609,7 +4499,7 @@
       "price_change_1d": 0.07,
       "price_change_5d": 4.48,
       "price_change_1mo": 6.53,
-      "total_volume": 4543649
+      "total_volume": 5306200
     },
     {
       "symbol": "PNW",
@@ -4620,7 +4510,7 @@
       "price_change_1d": 0.47,
       "price_change_5d": 1.39,
       "price_change_1mo": -1.21,
-      "total_volume": 1591434
+      "total_volume": 1627700
     },
     {
       "symbol": "TRMB",
@@ -4631,7 +4521,7 @@
       "price_change_1d": -1.48,
       "price_change_5d": -1.38,
       "price_change_1mo": -17.24,
-      "total_volume": 2266280
+      "total_volume": 2499800
     },
     {
       "symbol": "LII",
@@ -4642,7 +4532,7 @@
       "price_change_1d": 2.51,
       "price_change_5d": 3.77,
       "price_change_1mo": 2.69,
-      "total_volume": 893641
+      "total_volume": 920800
     },
     {
       "symbol": "HII",
@@ -4653,7 +4543,7 @@
       "price_change_1d": 1.49,
       "price_change_5d": 4.41,
       "price_change_1mo": -0.37,
-      "total_volume": 336120
+      "total_volume": 336200
     },
     {
       "symbol": "JKHY",
@@ -4664,7 +4554,7 @@
       "price_change_1d": -4.47,
       "price_change_5d": -5.18,
       "price_change_1mo": 5.65,
-      "total_volume": 1049299
+      "total_volume": 1075300
     },
     {
       "symbol": "LULU",
@@ -4675,7 +4565,7 @@
       "price_change_1d": -0.74,
       "price_change_5d": -4.0,
       "price_change_1mo": -4.35,
-      "total_volume": 2192603
+      "total_volume": 2198700
     },
     {
       "symbol": "GDDY",
@@ -4686,7 +4576,7 @@
       "price_change_1d": -4.99,
       "price_change_5d": -6.65,
       "price_change_1mo": -15.83,
-      "total_volume": 1874450
+      "total_volume": 1874700
     },
     {
       "symbol": "UDR",
@@ -4697,7 +4587,7 @@
       "price_change_1d": 1.06,
       "price_change_5d": 1.09,
       "price_change_1mo": 3.64,
-      "total_volume": 6218739
+      "total_volume": 6291000
     },
     {
       "symbol": "DPZ",
@@ -4708,7 +4598,7 @@
       "price_change_1d": 1.48,
       "price_change_5d": -1.4,
       "price_change_1mo": 10.58,
-      "total_volume": 501654
+      "total_volume": 545400
     },
     {
       "symbol": "IT",
@@ -4719,7 +4609,7 @@
       "price_change_1d": 0.87,
       "price_change_5d": 0.11,
       "price_change_1mo": -21.36,
-      "total_volume": 819080
+      "total_volume": 819200
     },
     {
       "symbol": "GL",
@@ -4730,18 +4620,7 @@
       "price_change_1d": 0.8,
       "price_change_5d": -1.06,
       "price_change_1mo": -3.59,
-      "total_volume": 810443
-    },
-    {
-      "symbol": "TECH",
-      "name": "Bio-Techne",
-      "sector": "Health Care",
-      "current_price": 72.99,
-      "market_cap": 11466052163.73,
-      "price_change_1d": 0.0,
-      "price_change_5d": 0.25,
-      "price_change_1mo": 0.56,
-      "total_volume": 0
+      "total_volume": 810900
     },
     {
       "symbol": "FDS",
@@ -4752,7 +4631,7 @@
       "price_change_1d": -1.61,
       "price_change_5d": 0.25,
       "price_change_1mo": -5.35,
-      "total_volume": 427865
+      "total_volume": 428000
     },
     {
       "symbol": "PNR",
@@ -4763,7 +4642,7 @@
       "price_change_1d": 0.88,
       "price_change_5d": -2.87,
       "price_change_1mo": 0.33,
-      "total_volume": 1426704
+      "total_volume": 1474600
     },
     {
       "symbol": "PAYC",
@@ -4774,7 +4653,7 @@
       "price_change_1d": 0.75,
       "price_change_5d": 0.59,
       "price_change_1mo": -6.28,
-      "total_volume": 750007
+      "total_volume": 758400
     },
     {
       "symbol": "COO",
@@ -4785,7 +4664,7 @@
       "price_change_1d": -2.96,
       "price_change_5d": -7.24,
       "price_change_1mo": -5.74,
-      "total_volume": 5975327
+      "total_volume": 6007400
     },
     {
       "symbol": "MOH",
@@ -4796,7 +4675,7 @@
       "price_change_1d": 1.51,
       "price_change_5d": 2.16,
       "price_change_1mo": 0.78,
-      "total_volume": 430391
+      "total_volume": 443700
     },
     {
       "symbol": "ALGN",
@@ -4807,7 +4686,7 @@
       "price_change_1d": -2.33,
       "price_change_5d": -6.35,
       "price_change_1mo": 0.5,
-      "total_volume": 587108
+      "total_volume": 604400
     },
     {
       "symbol": "DECK",
@@ -4818,7 +4697,7 @@
       "price_change_1d": -0.58,
       "price_change_5d": -5.35,
       "price_change_1mo": -4.73,
-      "total_volume": 3739624
+      "total_volume": 3874400
     },
     {
       "symbol": "HRL",
@@ -4829,7 +4708,7 @@
       "price_change_1d": -11.6,
       "price_change_5d": -15.5,
       "price_change_1mo": -9.13,
-      "total_volume": 22416102
+      "total_volume": 22480200
     },
     {
       "symbol": "DVA",
@@ -4840,7 +4719,7 @@
       "price_change_1d": 1.42,
       "price_change_5d": 0.02,
       "price_change_1mo": -12.35,
-      "total_volume": 529725
+      "total_volume": 529700
     },
     {
       "symbol": "UHS",
@@ -4851,7 +4730,7 @@
       "price_change_1d": 0.6,
       "price_change_5d": -7.7,
       "price_change_1mo": -2.64,
-      "total_volume": 554784
+      "total_volume": 562500
     },
     {
       "symbol": "ALB",
@@ -4862,7 +4741,7 @@
       "price_change_1d": 2.45,
       "price_change_5d": 5.23,
       "price_change_1mo": -5.3,
-      "total_volume": 1937216
+      "total_volume": 1938700
     },
     {
       "symbol": "BXP",
@@ -4873,7 +4752,7 @@
       "price_change_1d": -0.64,
       "price_change_5d": -1.19,
       "price_change_1mo": -0.33,
-      "total_volume": 952979
+      "total_volume": 968800
     },
     {
       "symbol": "CPT",
@@ -4884,7 +4763,7 @@
       "price_change_1d": -0.2,
       "price_change_5d": -0.96,
       "price_change_1mo": -3.31,
-      "total_volume": 1327198
+      "total_volume": 1327200
     },
     {
       "symbol": "FRT",
@@ -4895,7 +4774,7 @@
       "price_change_1d": 0.02,
       "price_change_5d": -1.64,
       "price_change_1mo": 0.91,
-      "total_volume": 769489
+      "total_volume": 848300
     },
     {
       "symbol": "HSIC",
@@ -4906,7 +4785,7 @@
       "price_change_1d": 0.01,
       "price_change_5d": -5.39,
       "price_change_1mo": -3.08,
-      "total_volume": 1330295
+      "total_volume": 1330400
     },
     {
       "symbol": "PODD",
@@ -4917,7 +4796,7 @@
       "price_change_1d": -1.97,
       "price_change_5d": -7.39,
       "price_change_1mo": -13.98,
-      "total_volume": 1801929
+      "total_volume": 1882000
     },
     {
       "symbol": "AOS",
@@ -4928,7 +4807,7 @@
       "price_change_1d": 2.06,
       "price_change_5d": -1.35,
       "price_change_1mo": 1.45,
-      "total_volume": 1251968
+      "total_volume": 1253000
     },
     {
       "symbol": "NCLH",
@@ -4939,7 +4818,7 @@
       "price_change_1d": -0.05,
       "price_change_5d": 12.59,
       "price_change_1mo": 6.69,
-      "total_volume": 14206784
+      "total_volume": 14217100
     },
     {
       "symbol": "MHK",
@@ -4950,7 +4829,7 @@
       "price_change_1d": 1.65,
       "price_change_5d": -1.5,
       "price_change_1mo": 0.89,
-      "total_volume": 628448
+      "total_volume": 628600
     },
     {
       "symbol": "EPAM",
@@ -4961,7 +4840,7 @@
       "price_change_1d": 0.62,
       "price_change_5d": 1.18,
       "price_change_1mo": 15.83,
-      "total_volume": 1024889
+      "total_volume": 1025000
     },
     {
       "symbol": "MGM",
@@ -4972,7 +4851,7 @@
       "price_change_1d": 0.12,
       "price_change_5d": -3.43,
       "price_change_1mo": 9.49,
-      "total_volume": 3119559
+      "total_volume": 3119600
     },
     {
       "symbol": "POOL",
@@ -4983,7 +4862,7 @@
       "price_change_1d": 0.81,
       "price_change_5d": 0.81,
       "price_change_1mo": 2.71,
-      "total_volume": 585784
+      "total_volume": 585800
     },
     {
       "symbol": "APTV",
@@ -4994,7 +4873,7 @@
       "price_change_1d": 2.28,
       "price_change_5d": 1.36,
       "price_change_1mo": -13.95,
-      "total_volume": 4514151
+      "total_volume": 4514300
     },
     {
       "symbol": "TAP",
@@ -5005,7 +4884,7 @@
       "price_change_1d": 1.52,
       "price_change_5d": -3.56,
       "price_change_1mo": -8.58,
-      "total_volume": 2407003
+      "total_volume": 2407100
     },
     {
       "symbol": "LW",
@@ -5016,7 +4895,7 @@
       "price_change_1d": -0.44,
       "price_change_5d": -0.44,
       "price_change_1mo": -7.22,
-      "total_volume": 856400
+      "total_volume": 856500
     },
     {
       "symbol": "CPB",
@@ -5027,7 +4906,7 @@
       "price_change_1d": 0.13,
       "price_change_5d": -2.03,
       "price_change_1mo": 6.68,
-      "total_volume": 6082990
+      "total_volume": 6085600
     },
     {
       "symbol": "CAG",
@@ -5038,7 +4917,7 @@
       "price_change_1d": -0.2,
       "price_change_5d": -5.62,
       "price_change_1mo": 1.16,
-      "total_volume": 18203920
+      "total_volume": 18206500
     },
     {
       "symbol": "TTD",
@@ -5049,7 +4928,7 @@
       "price_change_1d": 1.37,
       "price_change_5d": 4.9,
       "price_change_1mo": 17.77,
-      "total_volume": 13464529
+      "total_volume": 14830200
     },
     {
       "symbol": "MOS",
@@ -5060,7 +4939,7 @@
       "price_change_1d": 0.0,
       "price_change_5d": 7.52,
       "price_change_1mo": 14.98,
-      "total_volume": 6828901
+      "total_volume": 6834800
     },
     {
       "symbol": "ARE",
@@ -5071,7 +4950,7 @@
       "price_change_1d": -1.94,
       "price_change_5d": -8.63,
       "price_change_1mo": -7.52,
-      "total_volume": 3759472
+      "total_volume": 3769700
     },
     {
       "symbol": "TFX",
@@ -5082,7 +4961,7 @@
       "price_change_1d": -1.5,
       "price_change_5d": -2.28,
       "price_change_1mo": 17.16,
-      "total_volume": 787053
+      "total_volume": 790300
     },
     {
       "symbol": "BLDR",
@@ -5093,7 +4972,7 @@
       "price_change_1d": 2.01,
       "price_change_5d": -1.9,
       "price_change_1mo": -11.62,
-      "total_volume": 2132518
+      "total_volume": 2132600
     },
     {
       "symbol": "CTVA",
@@ -5104,7 +4983,7 @@
       "price_change_1d": 1.59,
       "price_change_5d": 1.35,
       "price_change_1mo": -30.02,
-      "total_volume": 18857172
+      "total_volume": 18860100
     },
     {
       "symbol": "RHI",
@@ -5115,7 +4994,7 @@
       "price_change_1d": 0.54,
       "price_change_5d": -5.0,
       "price_change_1mo": -15.13,
-      "total_volume": 1302644
+      "total_volume": 1412300
     },
     {
       "symbol": "PARA",
@@ -5126,29 +5005,95 @@
       "price_change_1d": 0.69,
       "price_change_5d": 6.23,
       "price_change_1mo": -98.28,
-      "total_volume": 471586
+      "total_volume": 477100
     },
     {
       "symbol": "XYZ",
       "name": "Block, Inc.",
       "sector": "Financials",
-      "current_price": 78.1,
+      "current_price": 78.12,
       "market_cap": 0,
-      "price_change_1d": -2.14,
-      "price_change_5d": 2.63,
-      "price_change_1mo": 1.32,
-      "total_volume": 8738860
+      "price_change_1d": -2.12,
+      "price_change_5d": 2.65,
+      "price_change_1mo": 1.35,
+      "total_volume": 8771900
     },
     {
       "symbol": "XOM",
       "name": "ExxonMobil",
       "sector": "Energy",
-      "current_price": 161.35,
+      "current_price": 161.37,
       "market_cap": 0,
-      "price_change_1d": -1.05,
-      "price_change_5d": 2.07,
-      "price_change_1mo": -9.63,
-      "total_volume": 8260764
+      "price_change_1d": -1.04,
+      "price_change_5d": 2.08,
+      "price_change_1mo": -9.62,
+      "total_volume": 10185300
+    },
+    {
+      "symbol": "USB",
+      "name": "U.S. Bancorp",
+      "sector": "Financials",
+      "current_price": 56.94,
+      "market_cap": 0,
+      "price_change_1d": -2.65,
+      "price_change_5d": -2.75,
+      "price_change_1mo": -5.87,
+      "total_volume": 7180700
+    },
+    {
+      "symbol": "UNP",
+      "name": "Union Pacific Corporation",
+      "sector": "Industrials",
+      "current_price": 301.96,
+      "market_cap": 0,
+      "price_change_1d": -0.52,
+      "price_change_5d": 1.2,
+      "price_change_1mo": -1.64,
+      "total_volume": 2752200
+    },
+    {
+      "symbol": "UPS",
+      "name": "United Parcel Service",
+      "sector": "Industrials",
+      "current_price": 119.13,
+      "market_cap": 0,
+      "price_change_1d": 1.16,
+      "price_change_5d": 6.87,
+      "price_change_1mo": 10.19,
+      "total_volume": 4955600
+    },
+    {
+      "symbol": "URI",
+      "name": "United Rentals",
+      "sector": "Industrials",
+      "current_price": 1169.0,
+      "market_cap": 0,
+      "price_change_1d": 3.86,
+      "price_change_5d": 15.09,
+      "price_change_1mo": -0.37,
+      "total_volume": 560900
+    },
+    {
+      "symbol": "UNH",
+      "name": "UnitedHealth Group",
+      "sector": "Health Care",
+      "current_price": 362.97,
+      "market_cap": 0,
+      "price_change_1d": 1.04,
+      "price_change_5d": 4.85,
+      "price_change_1mo": -9.36,
+      "total_volume": 6765400
+    },
+    {
+      "symbol": "VLO",
+      "name": "Valero Energy",
+      "sector": "Energy",
+      "current_price": 356.86,
+      "market_cap": 0,
+      "price_change_1d": 0.04,
+      "price_change_5d": 10.48,
+      "price_change_1mo": -6.11,
+      "total_volume": 2240800
     },
     {
       "symbol": "VTR",
@@ -5159,7 +5104,18 @@
       "price_change_1d": 0.68,
       "price_change_5d": 1.75,
       "price_change_1mo": 2.5,
-      "total_volume": 2934266
+      "total_volume": 2940500
+    },
+    {
+      "symbol": "VLTO",
+      "name": "Veralto",
+      "sector": "Industrials",
+      "current_price": 119.74,
+      "market_cap": 0,
+      "price_change_1d": -0.26,
+      "price_change_5d": -0.37,
+      "price_change_1mo": 3.49,
+      "total_volume": 1119100
     },
     {
       "symbol": "VRSN",
@@ -5170,7 +5126,18 @@
       "price_change_1d": -2.24,
       "price_change_5d": 2.23,
       "price_change_1mo": 6.18,
-      "total_volume": 769645
+      "total_volume": 820300
+    },
+    {
+      "symbol": "VRSK",
+      "name": "Verisk Analytics",
+      "sector": "Industrials",
+      "current_price": 196.76,
+      "market_cap": 0,
+      "price_change_1d": -4.09,
+      "price_change_5d": -3.91,
+      "price_change_1mo": -2.35,
+      "total_volume": 1371700
     },
     {
       "symbol": "VZ",
@@ -5181,7 +5148,7 @@
       "price_change_1d": -0.82,
       "price_change_5d": 0.32,
       "price_change_1mo": 5.28,
-      "total_volume": 13001608
+      "total_volume": 13239500
     },
     {
       "symbol": "VRTX",
@@ -5192,7 +5159,7 @@
       "price_change_1d": -1.32,
       "price_change_5d": -5.56,
       "price_change_1mo": -3.69,
-      "total_volume": 977015
+      "total_volume": 1050100
     },
     {
       "symbol": "VTRS",
@@ -5203,7 +5170,29 @@
       "price_change_1d": 0.56,
       "price_change_5d": 0.2,
       "price_change_1mo": 7.08,
-      "total_volume": 5940724
+      "total_volume": 6006100
+    },
+    {
+      "symbol": "VICI",
+      "name": "Vici Properties",
+      "sector": "Real Estate",
+      "current_price": 24.43,
+      "market_cap": 0,
+      "price_change_1d": -0.33,
+      "price_change_5d": -2.75,
+      "price_change_1mo": -2.28,
+      "total_volume": 10535400
+    },
+    {
+      "symbol": "V",
+      "name": "Visa Inc.",
+      "sector": "Financials",
+      "current_price": 430.33,
+      "market_cap": 0,
+      "price_change_1d": -0.64,
+      "price_change_5d": 1.4,
+      "price_change_1mo": 1.32,
+      "total_volume": 5586400
     },
     {
       "symbol": "VST",
@@ -5214,7 +5203,7 @@
       "price_change_1d": -0.31,
       "price_change_5d": 10.22,
       "price_change_1mo": -0.66,
-      "total_volume": 3406660
+      "total_volume": 3415900
     },
     {
       "symbol": "VMC",
@@ -5225,7 +5214,7 @@
       "price_change_1d": 1.22,
       "price_change_5d": -0.32,
       "price_change_1mo": 0.5,
-      "total_volume": 1123960
+      "total_volume": 1211200
     },
     {
       "symbol": "WRB",
@@ -5236,7 +5225,7 @@
       "price_change_1d": -0.92,
       "price_change_5d": -3.42,
       "price_change_1mo": 1.96,
-      "total_volume": 1245308
+      "total_volume": 1263900
     },
     {
       "symbol": "WAB",
@@ -5247,7 +5236,7 @@
       "price_change_1d": 0.88,
       "price_change_5d": 5.0,
       "price_change_1mo": 5.4,
-      "total_volume": 704109
+      "total_volume": 705100
     },
     {
       "symbol": "WMT",
@@ -5258,7 +5247,7 @@
       "price_change_1d": -0.47,
       "price_change_5d": -4.47,
       "price_change_1mo": -1.29,
-      "total_volume": 14546855
+      "total_volume": 14902300
     },
     {
       "symbol": "WM",
@@ -5269,7 +5258,7 @@
       "price_change_1d": -0.95,
       "price_change_5d": -2.09,
       "price_change_1mo": 1.86,
-      "total_volume": 1899320
+      "total_volume": 1921300
     },
     {
       "symbol": "WAT",
@@ -5280,7 +5269,7 @@
       "price_change_1d": 0.74,
       "price_change_5d": 6.42,
       "price_change_1mo": 7.7,
-      "total_volume": 927411
+      "total_volume": 938400
     },
     {
       "symbol": "WEC",
@@ -5291,7 +5280,7 @@
       "price_change_1d": 0.49,
       "price_change_5d": 0.2,
       "price_change_1mo": 2.91,
-      "total_volume": 2014099
+      "total_volume": 2014100
     },
     {
       "symbol": "WFC",
@@ -5302,7 +5291,7 @@
       "price_change_1d": -0.98,
       "price_change_5d": 0.15,
       "price_change_1mo": -5.06,
-      "total_volume": 11250979
+      "total_volume": 11684300
     },
     {
       "symbol": "WELL",
@@ -5313,7 +5302,7 @@
       "price_change_1d": 2.24,
       "price_change_5d": 1.85,
       "price_change_1mo": 5.27,
-      "total_volume": 2419017
+      "total_volume": 2426000
     },
     {
       "symbol": "WST",
@@ -5324,7 +5313,7 @@
       "price_change_1d": 0.34,
       "price_change_5d": -1.92,
       "price_change_1mo": -10.27,
-      "total_volume": 619261
+      "total_volume": 712600
     },
     {
       "symbol": "WDC",
@@ -5335,7 +5324,7 @@
       "price_change_1d": 2.04,
       "price_change_5d": 21.04,
       "price_change_1mo": -2.6,
-      "total_volume": 4713304
+      "total_volume": 4845600
     },
     {
       "symbol": "WY",
@@ -5346,7 +5335,7 @@
       "price_change_1d": 0.78,
       "price_change_5d": 1.22,
       "price_change_1mo": -2.44,
-      "total_volume": 8131429
+      "total_volume": 8182900
     },
     {
       "symbol": "WSM",
@@ -5357,7 +5346,7 @@
       "price_change_1d": 0.49,
       "price_change_5d": -9.15,
       "price_change_1mo": -25.63,
-      "total_volume": 1919877
+      "total_volume": 1950200
     },
     {
       "symbol": "WMB",
@@ -5368,7 +5357,7 @@
       "price_change_1d": 2.13,
       "price_change_5d": 11.11,
       "price_change_1mo": 3.71,
-      "total_volume": 12223407
+      "total_volume": 12975300
     },
     {
       "symbol": "WTW",
@@ -5379,7 +5368,7 @@
       "price_change_1d": -0.2,
       "price_change_5d": 0.19,
       "price_change_1mo": 8.52,
-      "total_volume": 445230
+      "total_volume": 445200
     },
     {
       "symbol": "WDAY",
@@ -5390,7 +5379,7 @@
       "price_change_1d": -3.18,
       "price_change_5d": -5.48,
       "price_change_1mo": -13.92,
-      "total_volume": 2491971
+      "total_volume": 2492200
     },
     {
       "symbol": "WYNN",
@@ -5401,7 +5390,7 @@
       "price_change_1d": -0.45,
       "price_change_5d": -4.86,
       "price_change_1mo": 5.76,
-      "total_volume": 1457851
+      "total_volume": 1515500
     },
     {
       "symbol": "XEL",
@@ -5412,7 +5401,7 @@
       "price_change_1d": 0.48,
       "price_change_5d": 1.6,
       "price_change_1mo": 3.88,
-      "total_volume": 6952460
+      "total_volume": 6952500
     },
     {
       "symbol": "XYL",
@@ -5423,7 +5412,7 @@
       "price_change_1d": 2.02,
       "price_change_5d": 3.84,
       "price_change_1mo": 3.4,
-      "total_volume": 2531601
+      "total_volume": 2539200
     },
     {
       "symbol": "YUM",
@@ -5434,7 +5423,7 @@
       "price_change_1d": 1.07,
       "price_change_5d": 0.34,
       "price_change_1mo": 6.4,
-      "total_volume": 1195360
+      "total_volume": 1199000
     },
     {
       "symbol": "ZBRA",
@@ -5445,7 +5434,7 @@
       "price_change_1d": -0.17,
       "price_change_5d": 3.3,
       "price_change_1mo": -8.93,
-      "total_volume": 294575
+      "total_volume": 294700
     },
     {
       "symbol": "ZBH",
@@ -5456,18 +5445,18 @@
       "price_change_1d": 0.35,
       "price_change_5d": -3.61,
       "price_change_1mo": 8.98,
-      "total_volume": 1472284
+      "total_volume": 1472300
     },
     {
       "symbol": "ZTS",
       "name": "Zoetis",
       "sector": "Health Care",
-      "current_price": 78.55,
+      "current_price": 78.59,
       "market_cap": 0,
-      "price_change_1d": 0.71,
-      "price_change_5d": -4.9,
-      "price_change_1mo": -5.57,
-      "total_volume": 4721778
+      "price_change_1d": 0.76,
+      "price_change_5d": -4.85,
+      "price_change_1mo": -5.52,
+      "total_volume": 4840600
     }
   ]
 }
