@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T03:16:56.225059+00:00",
+  "updated_at": "2026-12-08T07:23:03.768127+00:00",
   "indexes": {
     "sp500": {
       "total_stocks": 496,
@@ -7,8 +7,8 @@
         "AAPL",
         "GOOGL",
         "GOOG",
-        "NVDA",
-        "MSFT"
+        "MSFT",
+        "NVDA"
       ]
     },
     "qqq": {
@@ -17,18 +17,18 @@
         "AAPL",
         "GOOGL",
         "GOOG",
-        "NVDA",
-        "MSFT"
+        "MSFT",
+        "NVDA"
       ]
     },
     "dia": {
       "total_stocks": 30,
       "top5": [
         "AAPL",
-        "NVDA",
         "MSFT",
+        "NVDA",
         "AMZN",
-        "JPM"
+        "WMT"
       ]
     }
   }
