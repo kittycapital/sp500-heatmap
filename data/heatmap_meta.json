@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-22T02:59:34.767800+00:00",
+  "updated_at": "2026-12-23T01:56:39.326351+00:00",
   "indexes": {
     "sp500": {
-      "total_stocks": 495,
+      "total_stocks": 496,
       "top5": [
         "AAPL",
         "GOOGL",
@@ -28,7 +28,7 @@
         "MSFT",
         "NVDA",
         "AMZN",
-        "JPM"
+        "WMT"
       ]
     }
   }
