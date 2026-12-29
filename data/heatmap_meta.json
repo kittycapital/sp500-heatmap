@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-26T01:59:36.278191+00:00",
+  "updated_at": "2026-12-29T04:06:54.010564+00:00",
   "indexes": {
     "sp500": {
-      "total_stocks": 496,
+      "total_stocks": 495,
       "top5": [
         "AAPL",
         "GOOGL",
